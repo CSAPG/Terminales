@@ -21,6 +21,7 @@
     --gris-fond: #F5F7FA;
     --gris-bord: #DDE3EC;
     --texte: #1A2A3A;
+    --auteur-cpg: linear-gradient(to bottom, #E74C3C, #F39C12, #2ECC71, #3498DB, #9B59B6);
     --texte-leger: #5A6B7A;
     --blanc: #FFFFFF;
     --rouge: #C0392B;
@@ -866,6 +867,8 @@
     border-radius: 12px;
     padding: 16px;
   }
+  .bilan-card-cpg { position: relative; overflow: hidden; padding-left: 20px; }
+  .bilan-card-cpg::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--auteur-cpg); }
   .bilan-card h4 {
     font-family: 'Outfit', sans-serif;
     font-size: 0.92rem;
@@ -1176,6 +1179,23 @@
     transition: filter 0.15s, transform 0.12s;
   }
   .pastille-blue:hover { filter: brightness(0.90); transform: translateY(-1px); }
+  .pastille-cpg {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 18px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: linear-gradient(var(--blanc), var(--blanc)) padding-box,
+                linear-gradient(to right, #E74C3C, #F39C12, #2ECC71, #3498DB, #9B59B6) border-box;
+    color: var(--texte);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: filter 0.15s, transform 0.12s;
+  }
+  .pastille-cpg:hover { filter: brightness(0.95); transform: translateY(-1px); }
   .pastille-card {
     display: flex;
     flex-direction: column;
@@ -1827,6 +1847,10 @@ print("Coefficient d'absorption molaire epsilon =", epsilon, "L.mol^-1.cm^-1")</
 
     <div class="def-card">
       <p>L'association des molécules d'alcools par liaison hydrogène provoque la <strong>diminution</strong> de la valeur du nombre d'onde σ du maximum d'absorption de la liaison O–H et l'<strong>élargissement</strong> de la bande d'absorption. La liaison O–H étant affaiblie, on a besoin de moins d'énergie pour la faire vibrer ; par conséquent λ est plus longue et σ plus petit.</p>
+    </div>
+
+    <div class="pastille-video-row">
+      <a class="pastille-cpg" href="https://youtu.be/NfMOmEz1s4U" target="_blank" rel="noopener">▶ Vidéo — Spectroscopie IR : liaison O–H libre ou liée</a>
     </div>
 
     <div class="exo-card">
@@ -4537,6 +4561,13 @@ vEqv=2*n0/cB      # Calcul du volume équivalent (en mL)</pre>
       <div class="bilan-card" style="cursor:pointer;transition:box-shadow 0.2s;border-left:4px solid var(--vert);" onmouseover="this.style.boxShadow='0 4px 16px rgba(58,138,110,0.18)'" onmouseout="this.style.boxShadow=''">
         <h4 style="color:var(--vert);">▶ Titrage conductimétrique</h4>
         <p style="font-size:0.82rem;color:var(--texte-leger);margin-top:4px;line-height:1.5;"> Paul Olivier</p>
+      </div>
+    </a>
+
+    <a href="https://youtu.be/NfMOmEz1s4U" target="_blank" rel="noopener" style="text-decoration:none;">
+      <div class="bilan-card bilan-card-cpg" style="cursor:pointer;transition:box-shadow 0.2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(26,42,58,0.18)'" onmouseout="this.style.boxShadow=''">
+        <h4 style="color:var(--texte);">▶ Spectroscopie IR : liaison O–H libre ou liée</h4>
+        <p style="font-size:0.82rem;color:var(--texte-leger);margin-top:4px;line-height:1.5;">cpg sciences · Terminale spécialité, contrôle de qualité</p>
       </div>
     </a>
 
