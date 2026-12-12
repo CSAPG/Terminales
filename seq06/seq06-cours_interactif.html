@@ -22,6 +22,7 @@
     --gris-bord: #DDE3EC;
     --texte: #1A2A3A;
     --texte-leger: #5A6B7A;
+    --auteur-cpg: linear-gradient(to bottom, #E74C3C, #F39C12, #2ECC71, #3498DB, #9B59B6);
     --blanc: #FFFFFF;
     --rouge: #C0392B;
     --rouge-clair: #FDEDEC;
@@ -1046,6 +1047,31 @@
   .pastille-sujet:hover { background: var(--bleu-clair); }
   .pastille-corrige { color: var(--vert); border-color: var(--vert); }
   .pastille-corrige:hover { background: var(--vert-clair); }
+  .doc-flex { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+  .doc-flex > .doc-text { flex: 1 1 260px; min-width: 0; }
+  .doc-media { flex: 0 0 auto; text-align: center; max-width: 100%; }
+  .doc-media img { max-width: 100%; height: auto; border-radius: 6px; background: #fff; }
+  .doc-media .fig-caption { font-size: 0.78rem; color: var(--texte-leger); line-height: 1.35; margin-top: 4px; }
+  .bilan-card-cpg { position: relative; overflow: hidden; padding-left: 20px; }
+  .bilan-card-cpg::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--auteur-cpg); }
+  .pastille-video-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; margin-bottom: 14px; }
+  .pastille-cpg {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 18px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: linear-gradient(var(--blanc), var(--blanc)) padding-box,
+                linear-gradient(to right, #E74C3C, #F39C12, #2ECC71, #3498DB, #9B59B6) border-box;
+    color: var(--texte);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: filter 0.15s, transform 0.12s;
+  }
+  .pastille-cpg:hover { filter: brightness(0.95); transform: translateY(-1px); }
 
   /* ── CANVAS ANIMATION ── */
   .anim-canvas-wrap {
@@ -1573,7 +1599,7 @@
       <span class="sub-tab-num">3</span> Interfrange
     </button>
     <button class="sub3-tab-btn" data-sub="I4" onclick="switchSubTab('I',3)">
-      <span class="sub-tab-num">4</span> Simulation
+      <span class="sub-tab-num">4</span> Simulation et vidéo
     </button>
   </div>
 
@@ -1863,6 +1889,98 @@ else:
       </div>
     </div>
 
+    <div class="section-title"><span class="icon">📏</span> Mesurer l'interfrange</div>
+    <div class="def-card">
+      <div class="doc-flex">
+        <div class="doc-text">
+          <p>Pour mesurer i avec précision, on mesure la distance entre la <strong>première et la dernière frange brillante</strong>, puis on divise par le <strong>nombre d'interfranges</strong> : pour N franges brillantes, il y a N − 1 interfranges.</p>
+        </div>
+        <div class="doc-media">
+          <img src="images-cours/mesure-interfrange.png" alt="Photographie d'une figure d'interférences obtenue avec un laser rouge : onze franges brillantes alignées au-dessus d'une règle graduée. La première frange est en face de 14,60 cm et la dernière en face de 19,50 cm ; ces dix interfranges mesurent 4,90 cm au total." style="width:360px;">
+          <div class="fig-caption" style="max-width:360px;">Laser rouge : 11 franges brillantes, soit 10 interfranges, entre 14,60 cm et 19,50 cm.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="exo-card">
+      <h3>✏️ Exercice — Déterminer la distance entre deux fentes</h3>
+      <div class="exo-enonce">
+        La photographie ci-dessus montre une figure d'interférences obtenue avec un laser rouge de longueur d'onde λ = 650 nm. L'écran est placé à D = 2,0 m des fentes d'Young.
+      </div>
+      <div class="question-block">
+        <div class="question-label">1) Mesurer sur la photographie la distance occupée par 10 interfranges, puis en déduire l'interfrange i (en mm).</div>
+        <div class="num-field-wrap">
+          <label>i =</label>
+          <input type="text" class="num-input" id="mes-i" placeholder="valeur">
+          <span class="num-unit">mm</span>
+          <button class="btn-verif" onclick="checkNum('mes-i', 4.9, 0.2)">Vérifier</button>
+          <span class="num-feedback" id="mes-i-fb"></span>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="question-label">2) En déduire la distance a entre les deux fentes (en mm).</div>
+        <div class="num-field-wrap">
+          <label>a =</label>
+          <input type="text" class="num-input" id="mes-a" placeholder="valeur">
+          <span class="num-unit">mm</span>
+          <button class="btn-verif" onclick="checkNum('mes-a', 0.265, 0.02)">Vérifier</button>
+          <span class="num-feedback" id="mes-a-fb"></span>
+        </div>
+      </div>
+      <button class="btn-correction2" onclick="toggleCorrection('corr-mes-i')">▶ Voir la correction</button>
+      <div class="correction-box" id="corr-mes-i">
+        <div class="calc-step">10 i = 19,50 − 14,60 = 4,90 cm, donc i = 4,90 / 10 = 0,490 cm = <strong>4,9 mm</strong></div>
+        <div class="calc-step">i = λ·D / a, donc a = λ·D / i = 650×10⁻⁹ × 2,0 / 4,9×10⁻³ ≈ 2,7×10⁻⁴ m = <strong>0,27 mm</strong></div>
+      </div>
+    </div>
+
+    <div class="def-card">
+      <h3>📜 Histoire des sciences — Thomas Young mesure la longueur d'onde</h3>
+      <div class="doc-flex">
+        <div class="doc-text">
+          <p>Entre 1801 et 1803, le physicien et médecin britannique <strong>Thomas Young</strong> interprète des expériences d'interférences lumineuses avec le modèle ondulatoire de la lumière. En comparant diverses expériences, il en déduit les premières valeurs de la longueur d'onde des radiations visibles :</p>
+          <ul>
+            <li>pour le <strong>rouge extrême</strong> : environ 1/36 000 de pouce ;</li>
+            <li>pour le <strong>violet extrême</strong> : environ 1/60 000 de pouce.</li>
+          </ul>
+          <p>Le pouce anglais vaut 2,54 cm.</p>
+        </div>
+        <div class="doc-media">
+          <img src="images-cours/Thomas_Young_by_Briggs_cropped.jpg" alt="Portrait de Thomas Young par Henry Perronet Briggs" style="width:170px; border:1px solid #ddd; padding:4px;">
+          <div class="fig-caption" style="max-width:170px;">Thomas Young (1773-1829), portrait par Henry Perronet Briggs, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Young_by_Briggs_cropped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0</div>
+        </div>
+      </div>
+      <div class="question-block" style="margin-top:10px;">
+        <div class="question-label">Exprimer en nanomètres les valeurs obtenues par Young et les comparer aux valeurs actuelles des limites du spectre visible.</div>
+      </div>
+      <button class="btn-correction2" onclick="toggleCorrection('corr-young')">▶ Voir la correction</button>
+      <div class="correction-box" id="corr-young">
+        <div class="calc-step">Rouge : λ = 2,54×10⁻² / 36 000 ≈ 7,06×10⁻⁷ m ≈ <strong>706 nm</strong></div>
+        <div class="calc-step">Violet : λ = 2,54×10⁻² / 60 000 ≈ 4,23×10⁻⁷ m ≈ <strong>423 nm</strong></div>
+        <div class="calc-step">Aujourd'hui, le spectre visible s'étend d'environ 400 nm (violet) à 780 nm (rouge). Les valeurs de Young sont du bon ordre de grandeur : il y a environ 6 % d'écart pour le violet, et le rouge est situé dans le domaine visible, un peu avant la limite actuelle.</div>
+      </div>
+    </div>
+
+    <div class="def-card">
+      <h3>🔭 Pour aller plus loin — de Michelson à LIGO</h3>
+      <div class="doc-flex">
+        <div class="doc-text">
+          <p>Les interférences permettent de mesurer des longueurs avec une précision extrême. En 1892, <strong>Albert Michelson</strong> utilise son interféromètre pour mesurer le mètre étalon : il le trouve égal à 1 553 164,13 longueurs d'onde de la raie rouge du cadmium (λ ≈ 643,8 nm).</p>
+          <p>Plus d'un siècle plus tard, l'observatoire <strong>LIGO</strong> utilise des interféromètres de Michelson dont les bras mesurent 4 km. Le 14 septembre 2015, il détecte pour la première fois des ondes gravitationnelles : le passage de l'onde modifie la longueur des bras d'environ 10⁻¹⁸ m, ce qui fait varier la différence de marche δ et donc l'éclairement du détecteur.</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:20px; justify-content:center; align-items:flex-start; flex-wrap:wrap; margin-top:12px;">
+        <div class="doc-media">
+          <img src="images-cours/ligo1.jpg" alt="Vue aérienne de l'observatoire LIGO de Hanford : deux bras de 4 km de long, perpendiculaires, au milieu d'un paysage de plaine." style="width:420px;">
+          <div class="fig-caption" style="max-width:420px;">Observatoire LIGO de Hanford (États-Unis). Crédit : Caltech/MIT/LIGO Lab</div>
+        </div>
+        <div class="doc-media">
+          <img src="images-cours/ligo2.jpg" alt="Illustration de la première détection d'ondes gravitationnelles, GW150914, produites par la fusion de deux trous noirs." style="width:420px;">
+          <div class="fig-caption" style="max-width:420px;">GW150914, première détection d'ondes gravitationnelles (14 septembre 2015). Crédit : LIGO, NSF, illustration : A. Simonnet (SSU)</div>
+        </div>
+      </div>
+    </div>
+
     <div class="section-title"><span class="icon">🌈</span> Cas de la lumière blanche</div>
     <div class="fig-box">
       <img src="images-cours/bulle.png" alt="Bulle de savon irisée présentant des couleurs interférentielles tourbillonnantes, dues aux interférences de la lumière blanche sur le film mince de savon." style="max-width:25%;">
@@ -1939,7 +2057,11 @@ else:
   <div class="sub-tab-content" id="sub-I-3">
 
     <div class="intro-box">
-      Utilise la simulation PhET « Interférences d'ondes » pour retrouver, par la manipulation, les conditions d'interférences, leur nature en un point donné, et l'interfrange.
+      Regarde la vidéo pour revoir les notions clés des interférences, puis utilise la simulation PhET « Interférences d'ondes » pour retrouver, par la manipulation, les conditions d'interférences, leur nature en un point donné, et l'interfrange.
+    </div>
+
+    <div class="pastille-video-row">
+      <a class="pastille-cpg" href="https://youtu.be/bz4nNIb6-N0" target="_blank" rel="noopener">▶ Vidéo — Interférences lumineuses</a>
     </div>
 
     <div class="activite-card">
@@ -3822,6 +3944,12 @@ plt.show()</pre>
 
     <div class="section-title"><span class="icon">🎬</span> Vidéos du cours</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px;">
+      <a href="https://youtu.be/bz4nNIb6-N0" target="_blank" rel="noopener" style="text-decoration:none;">
+        <div class="bilan-card bilan-card-cpg" style="cursor:pointer;transition:box-shadow 0.2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(26,42,58,0.18)'" onmouseout="this.style.boxShadow=''">
+          <h4 style="color:var(--texte);">▶ Interférences lumineuses</h4>
+          <p style="font-size:0.82rem;color:var(--texte-leger);margin-top:4px;line-height:1.5;">cpg sciences · Terminale spécialité, diffraction et interférences · 7 min 32</p>
+        </div>
+      </a>
       <a href="https://www.pearltrees.com/private/id105411901/item805179014?paccess=47d6acbbcd8.2ffe0e86.bd51fc4c329645d43677cb94834fa329" target="_blank" rel="noopener" style="text-decoration:none;">
         <div class="bilan-card" style="cursor:pointer;transition:box-shadow 0.2s;border-left:4px solid var(--bleu);" onmouseover="this.style.boxShadow='0 4px 16px rgba(45,95,138,0.18)'" onmouseout="this.style.boxShadow=''">
           <h4 style="color:var(--bleu);">▶ Cours 3 — Diffraction</h4>
