@@ -1179,7 +1179,7 @@
 <div class="intro-box">
       Un condensateur est constitué de deux surfaces conductrices en regard, séparées par un isolant (diélectrique).
       Lorsqu'il est chargé, des charges de signes opposés s'accumulent sur chacune de ses armatures.
-      Sa capacité C dépend uniquement de sa géométrie et du matériau isolant : C = ε₀·εᵣ·S / d.
+      Sa capacité C dépend uniquement de sa géométrie et du matériau isolant : C = ε₀·εᵣ·S / d. Ordres de grandeur usuels : de quelques pF à quelques mF pour les condensateurs courants (le plus souvent en nF ou en µF) ; du farad à quelques milliers de farads pour les supercondensateurs.
     </div>
 <div class="key-point" style="padding:0;overflow:hidden;">
 <!-- ══ PARTIE HAUTE : Condensateur plan interactif ══ -->
@@ -1455,7 +1455,7 @@
 <div class="deriv-step">
 <div class="step-num d">1</div>
 <div class="step-body d">
-<div class="step-title">Loi des mailles (K ouvert, générateur retiré)</div>
+<div class="step-title">Loi des mailles (générateur retiré, circuit R–C fermé)</div>
 <div class="step-eq">
               Le circuit ne contient plus que R et C :<br/>
               −u<sub>R</sub> − u<sub>C</sub> = 0<br/>
@@ -1746,7 +1746,7 @@
 <div style="background:rgba(232, 120, 58,0.05);border:1px solid rgba(232, 120, 58,0.2);border-radius:6px;
                 padding:9px 12px;margin-bottom:14px;font-size:12px;line-height:1.6;color:var(--text-dim);">
 <b style="color:var(--discharge-color)">📋 Contexte :</b> condensateur initialement chargé à U₀.
-      Le générateur est retiré (ou l'interrupteur ouvert) à t = 0.<br/>
+      À t = 0, le générateur est retiré et le condensateur se décharge dans la résistance R (circuit R–C fermé).<br/>
       U₀ = tension initiale  |  τ = RC  |  i₀ = −U₀/R (courant initial négatif)
     </div>
 <div class="bo-questions-grid">
@@ -2344,7 +2344,7 @@ Les 5 trous d'une même ligne sont reliés par une barre métallique ; de même,
 <p class="q-text">Réaliser le montage ci-contre, relier la carte à l'ordinateur, vérifier le type de carte et le port, puis recopier et téléverser le programme ci-dessous.
   <button class="btn-indice" onclick="toggleIndice('ind-act3-2')">💡 Indice</button>
 </p>
-<div class="indice-box" id="ind-act3-2">La LED a une <b>anode</b> (+, patte longue) et une <b>cathode</b> (−, patte courte) : respectez le sens de branchement. La résistance de 330 Ω (orange-orange-rouge) protège la LED en limitant le courant.</div>
+<div class="indice-box" id="ind-act3-2">La LED a une <b>anode</b> (+, patte longue) et une <b>cathode</b> (−, patte courte) : respectez le sens de branchement. La résistance de 330 Ω (orange-orange-marron) protège la LED en limitant le courant.</div>
 </div>
 <div class="doc-media" style="flex:0 1 260px;">
 <img alt="Montage pour allumer une LED : résistance 330 ohms, LED, code" src="Entrainements/AN1-6.png"/>
@@ -2520,7 +2520,7 @@ Un bouton poussoir en parallèle du condensateur permet une décharge instantan�
 <p class="q-text">Compiler et téléverser le programme <code>charge_capa.ino</code>. Suivre la charge du condensateur à partir du moniteur série. Lorsque le message « Fin de la charge du condensateur » s'affiche, décocher le défilement automatique et copier les valeurs de V<sub>C</sub> et de temps. Coller ces valeurs dans Regressi et représenter V<sub>C</sub> = f(t).
   <button class="btn-indice" onclick="toggleIndice('ind-act4-3')">💡 Indice</button>
 </p>
-<div class="indice-box" id="ind-act4-3">Le moniteur série affiche deux colonnes séparées par une tabulation (V<sub>C</sub> puis temps). Sélectionnez uniquement les lignes de valeurs numériques (pas les en-têtes), copiez-collez-les directement dans Regissi via Édition → Coller, puis créez le graphe V<sub>C</sub> en fonction de temps.</div>
+<div class="indice-box" id="ind-act4-3">Le moniteur série affiche deux colonnes séparées par une tabulation (V<sub>C</sub> puis temps). Sélectionnez uniquement les lignes de valeurs numériques (pas les en-têtes), copiez-collez-les directement dans Regressi via Édition → Coller, puis créez le graphe V<sub>C</sub> en fonction de temps.</div>
 
 <div style="background:var(--gris-fond);border:1px solid var(--gris-bord);border-radius:10px;padding:12px 16px;margin:10px 0;">
 <p style="font-size:.78rem;font-weight:700;color:var(--texte-leger);margin-bottom:6px;">📄 Fichier fourni : charge_capa.ino (extrait)</p>
@@ -3067,7 +3067,7 @@ Or τ = <em>RC</em>, donc <em>C</em> = τ/<em>R</em> = 150/100 = <strong>1,5 F</
 <em>Q</em> = 0,30 C et <em>U</em> = 1,5 kV = 1,5 × 10³ V<br/>
 <em>C</em> = 0,30 / (1,5 × 10³) = <strong>2,0 × 10⁻⁴ F</strong> (soit 200 µF).</p>
 <p style="margin:0;"><strong>b.</strong> τ = <em>RC</em> = 75 × (2,0 × 10⁻⁴) = 1,5 × 10⁻² s = <strong>15 ms</strong>.<br/>
-Cet ordre de grandeur (quelques dizaines de millisecondes) est cohérent avec la durée réelle d'un choc de défibrillateur.</p>
+Le condensateur est pratiquement déchargé au bout de 5τ ≈ 75 ms : la durée du choc est donc de quelques dizaines de millisecondes.</p>
 </div>
 </div>
 
@@ -3423,7 +3423,7 @@ La présence d'un dispositif de chauffage intégré permet de maintenir le capte
 <p style="margin:0 0 10px;"><strong>1.b.</strong> Association en dérivation de <em>n</em> = 80 condensateurs identiques : <em>C</em><sub>tot</sub> = <em>n</em> × <em>kS</em>/<em>d</em>, d'où <em>S</em> = <em>C</em><sub>tot</sub> × <em>d</em> / (<em>n</em> × <em>k</em>).<br/>
 En prenant <em>L</em> = 32,0 mm comme longueur des doigts en regard, <em>S</em> = <em>L</em> × <em>e</em>, donc :<br/>
 <em>e</em> = <em>C</em><sub>tot</sub> × <em>d</em> / (<em>n</em> × <em>k</em> × <em>L</em>) = (100×10⁻¹² × 1,0×10⁻⁴) / (80 × 4,4×10⁻¹¹ × 32,0×10⁻³) ≈ <strong>8,9 × 10⁻⁵ m</strong> (soit environ 89 µm).<br/>
-<span style="font-size:.78rem;color:var(--texte-leger);">(Épaisseur cohérente avec un film métallique déposé de quelques dizaines de micromètres. Si l'énoncé de votre édition attribue plutôt <em>L</em> = 22,5 mm à la longueur des doigts, remplacez cette valeur dans le calcul : le principe de la méthode reste identique.)</span></p>
+<span style="font-size:.78rem;color:var(--texte-leger);">(Épaisseur cohérente avec un film métallique déposé de quelques dizaines de micromètres.)</span></p>
 <p style="margin:0 0 8px;"><strong>2.a.</strong> Circuit RC série : générateur idéal <em>E</em>, résistance <em>R</em>, condensateur <em>C</em>, identique au schéma du Doc. 2 (Activité 4).</p>
 <div style="text-align:center;margin:0 0 12px;"><img alt="Circuit RC série équivalent" src="Entrainements/fig2-circuit-rc-serie.svg" style="max-width:300px;width:100%;"/></div>
 <p style="margin:0 0 8px;"><strong>2.b.</strong> Loi des mailles : <em>E</em> = <em>u</em><sub>R</sub> + <em>u</em><sub>C</sub> ; loi d'Ohm : <em>u</em><sub>R</sub> = <em>Ri</em> ; charge du condensateur : <em>i</em> = <em>C</em>×d<em>u</em><sub>C</sub>/d<em>t</em>.<br/>
@@ -3433,7 +3433,7 @@ D'où <em>RC</em>×d<em>u</em><sub>C</sub>/d<em>t</em> + <em>u</em><sub>C</sub> 
 <p style="margin:0 0 10px;"><strong>3.a.</strong> Sur l'enregistrement expérimental, on lit graphiquement τ ≈ 5 µs (date à laquelle <em>u</em><sub>C</sub> atteint 63 % × 5,0 V ≈ 3,15 V).<br/>
 <em>C</em> = τ/<em>R</em> = (5×10⁻⁶)/(10,0×10³) = 5,0×10⁻¹⁰ F = 500 pF.<br/>
 En interpolant dans le tableau entre 390 pF (50 %) et &gt; 550 pF (100 %) : taux d'humidité ≈ 50 + (500−390)/(550−390) × 50 ≈ <strong>85 %</strong>.<br/>
-<span style="font-size:.78rem;color:var(--texte-leger);">(Valeur à ajuster selon la lecture précise du graphique fourni par votre édition.)</span></p>
+<span style="font-size:.78rem;color:var(--texte-leger);">(Valeur dépendant de la précision de la lecture graphique.)</span></p>
 <p style="margin:0 0 10px;"><strong>3.b.</strong> La rosée est une fine pellicule d'eau qui s'évapore rapidement dès que le chauffage est activé, alors que la pluie continue apporte de l'eau en permanence, qui persiste malgré le chauffage. Le programme doit donc activer périodiquement l'élément chauffant, puis mesurer à nouveau la capacité (via τ) juste après : si la capacité rechute rapidement vers sa valeur « sec » (basse), il s'agissait de rosée ; si elle reste élevée malgré le chauffage (l'eau continue d'arriver), c'est de la pluie continue.</p>
 <p style="margin:0;"><strong>4.</strong> Lorsque le doigt touche l'écran, il se comporte comme un conducteur relié à un potentiel de référence : il capte (dévie) une partie des lignes de champ électrique qui reliaient initialement les fils A et B. Le nombre de lignes de champ reliant directement A à B <strong>diminue</strong> donc, ce qui se traduit par une <strong>diminution de la capacité <em>C</em><sub>x</sub></strong> entre A et B. C'est cette baisse locale de <em>C</em><sub>x</sub> que le microcontrôleur détecte pour localiser la position du toucher.</p>
 </div>
