@@ -2660,9 +2660,9 @@ else:
 
       <div class="question-block">
         <div class="question-label">4. En déduire, parmi les formules proposées, celle correspondant à l'expression de l'interfrange. Justifier.<br>
-        <span style="font-family:'DM Mono',monospace;font-size:0.84rem;">a/ i = x·b×D&nbsp;&nbsp;&nbsp;b/ i = x·D/b&nbsp;&nbsp;&nbsp;c/ i = x·b/D&nbsp;&nbsp;&nbsp;d/ i = λ/(D×b)</span>
+        <span style="font-family:'DM Mono',monospace;font-size:0.84rem;">a/ i = λ·b×D&nbsp;&nbsp;&nbsp;b/ i = λ·D/b&nbsp;&nbsp;&nbsp;c/ i = λ·b/D&nbsp;&nbsp;&nbsp;d/ i = λ/(D×b)</span>
         <button class="btn-indice2" onclick="toggleIndice2(this,'act5-ind-4')">💡 Indice</button></div>
-        <div class="indice-box" id="act5-ind-4"><p>Deux méthodes pour éliminer les mauvaises propositions : (1) l'homogénéité — une distance i doit s'exprimer uniquement à partir de grandeurs cohérentes entre elles (x est ici une grandeur auxiliaire de calcul, pas une donnée du problème isolée) ; (2) la cohérence avec ta réponse à la question 3 — i doit être proportionnel à D et inversement proportionnel à b. Une seule proposition vérifie ces deux critères.</p></div>
+        <div class="indice-box" id="act5-ind-4"><p>Deux méthodes pour éliminer les mauvaises propositions : (1) l'homogénéité — i est une longueur, donc l'expression proposée doit elle aussi être homogène à une longueur (λ, b et D sont trois longueurs) ; (2) la cohérence avec ta réponse à la question 3 — i doit être proportionnel à D et inversement proportionnel à b. Une seule proposition vérifie ces deux critères.</p></div>
       </div>
 
       <div class="question-block">
@@ -3150,7 +3150,7 @@ plt.show()</pre>
             </div>
             <div class="etape-msg-box" id="ex21-corr-c-console" style="font-family:'Outfit',monospace;font-size:0.82rem;white-space:pre-wrap;">&gt;&gt;&gt; Clique sur Exécuter pour lancer ce code avec A1 = 1 mV, A2 = 2 mV, φ = 0 rad.</div>
             <img id="ex21-corr-c-img" style="display:none;max-width:100%;border-radius:8px;margin:8px 0 14px;border:1px solid var(--gris-bord);">
-            <p style="margin:0 0 8px;"><strong>e.</strong> Avec A1 = 2 mV, A2 = 1 mV et φ = π rad, les deux signaux sont en <strong>opposition de phase</strong> : cos(x+π) = −cos(x), donc s2(t) est à chaque instant l'opposé d'un signal de même amplitude que s1. La somme s1(t)+s2(t) a alors pour amplitude |A1−A2| = |2−1| = <strong>1 mV</strong> : l'interférence est <strong>destructive</strong>, mais l'annulation n'est que partielle puisque A1 ≠ A2 (elle serait totale, amplitude nulle, si A1 = A2).</p>
+            <p style="margin:0 0 8px;"><strong>e.</strong> Avec A1 = 2 mV, A2 = 1 mV et φ = π rad, les deux signaux sont en <strong>opposition de phase</strong> : cos(x+π) = −cos(x), donc s2(t) est à chaque instant de signe opposé à s1(t), avec une amplitude deux fois plus petite : s2(t) = −s1(t)/2. La somme s1(t)+s2(t) a alors pour amplitude |A1−A2| = |2−1| = <strong>1 mV</strong> : l'interférence est <strong>destructive</strong>, mais l'annulation n'est que partielle puisque A1 ≠ A2 (elle serait totale, amplitude nulle, si A1 = A2).</p>
             <div class="anim-controls" style="margin-bottom:8px;">
               <button class="anim-btn" onclick="runEx21Fixed(2,1,'pi','ex21-corr-e-img','ex21-corr-e-console')">▶ Exécuter (valeurs de la question e : 2, 1, π)</button>
             </div>
@@ -3212,7 +3212,7 @@ plt.show()</pre>
           </div>
           <button class="btn-correction2" onclick="toggleCorrection('corr-ex32')">▶ Voir la correction</button>
           <div class="correction-box" id="corr-ex32">
-            <p style="margin:0 0 8px;"><strong>a.</strong> Les émetteurs à ultrasons utilisés dans ce type d'expérience émettent typiquement à une fréquence <em>f</em> de l'ordre de 40 kHz. Avec <em>v</em> ≈ 340 m·s⁻¹, on obtient λ = <em>v</em>/<em>f</em> = 340/40 000 ≈ 8,5 × 10⁻³ m, soit un ordre de grandeur du <strong>millimètre</strong>.</p>
+            <p style="margin:0 0 8px;"><strong>a.</strong> Les émetteurs à ultrasons utilisés dans ce type d'expérience émettent typiquement à une fréquence <em>f</em> de l'ordre de 40 kHz. Avec <em>v</em> ≈ 340 m·s⁻¹, on obtient λ = <em>v</em>/<em>f</em> = 340/40 000 ≈ 8,5 × 10⁻³ m, soit un ordre de grandeur de <strong>10⁻² m</strong> (le centimètre).</p>
             <p style="margin:0 0 8px;"><strong>b.</strong> Les deux ondes ultrasonores se superposent au niveau du récepteur (interférences). Lorsqu'elles arrivent <strong>en phase</strong> (différence de marche δ multiple entier de λ), elles se renforcent : l'amplitude mesurée à l'oscilloscope est <strong>maximale</strong> (interférences constructives). Lorsqu'elles arrivent <strong>en opposition de phase</strong> (δ multiple demi-entier de λ), elles s'annulent : l'amplitude est <strong>minimale</strong>, quasi nulle — c'est le « silence » obtenu en ajoutant du bruit à du bruit (interférences destructives).</p>
             <p style="margin:0;"><strong>c.</strong> En notant d₁ et d₂ les distances entre le point d'observation et chacune des deux sources ponctuelles synchrones et en phase, et δ = d₂ − d₁ la différence de marche, les interférences sont <strong>constructives</strong> lorsque : <strong>δ = k·λ</strong>, avec <em>k</em> ∈ ℤ (entier relatif).</p>
           </div>
@@ -3466,7 +3466,7 @@ plt.show()</pre>
               <tr><td>I(φ) = 1+cos(φ)</td><td>0 (minimale)</td><td>2 (maximale)</td><td>0 (minimale)</td><td>2 (maximale)</td></tr>
               <tr><td>Interférences</td><td>Destructives</td><td>Constructives</td><td>Destructives</td><td>Constructives</td></tr>
             </table>
-            <p style="margin:0 0 10px;font-size:0.82rem;font-style:italic;">Remarque : la simulation ci-dessous est tracée avec A1 = A2 = 1 (unité arbitraire du script), ce qui donne I_max = (A1+A2)² = 4 et I_min = (A1−A2)² = 0 ; seul le rapport I_max/I_min = 2 (soit un facteur 2 entre les deux, conforme à la formule ½(A1²+A2²)+A1A2cos(φ1−φ2) normalisée) importe pour la lecture qualitative du phénomène.</p>
+            <p style="margin:0 0 10px;font-size:0.82rem;font-style:italic;">Remarque : la simulation ci-dessous est tracée avec A1 = A2 = 1 (unité arbitraire du script) : la courbe (s₁ + s₂)² atteint donc une valeur instantanée maximale de (A1+A2)² = 4 lorsque les signaux sont en phase. L'intensité lumineuse, elle, est la valeur moyenne de cette courbe (droite rouge) : I_max = 2 pour φ = 0 et I_min = 0 pour φ = ±π, conformément à I(φ) = 1 + cos(φ).</p>
             <div class="anim-controls" style="margin-bottom:8px;">
               <button class="anim-btn" onclick="runEx40Fixed('-pi','ex40-corr-mpi-img','ex40-corr-mpi-console')">▶ Exécuter (φ = −π)</button>
             </div>
@@ -3583,7 +3583,7 @@ plt.show()</pre>
 
           <button class="btn-correction2" onclick="toggleCorrection('corr-ex41')" style="margin-top:14px;">▶ Voir la correction</button>
           <div class="correction-box" id="corr-ex41">
-            <p style="margin:0 0 8px;"><strong>1.</strong> Sur la figure obtenue avec le code fourni : l'échelle du graphe de gauche n'est pas adaptée (bornes 0-10 ms alors que T = 1 ms est utilisée dans le code au lieu de 5 ms, ce qui écrase les oscillations) ; il n'y a pas de légende sur l'axe des abscisses et s<sub>1</sub>(t)/s<sub>2</sub>(t) ne sont pas clairement identifiés (pas d'appel à <code>plt.legend()</code> sur ce graphe) ; il n'y a pas de titre. Sur le graphe de droite, l'échelle (0-1,5 ms) est bien trop resserrée par rapport à la période réelle (T = 5 ms), et il n'y a pas de légende sur les axes.</p>
+            <p style="margin:0 0 8px;"><strong>1.</strong> Sur la figure obtenue avec le code fourni : l'échelle du graphe de gauche n'est pas adaptée (bornes 0-10 ms alors que T = 1 ms est utilisée dans le code au lieu de 5 ms, ce qui écrase les oscillations) ; il n'y a pas de légende sur l'axe des abscisses et s<sub>1</sub>(t)/s<sub>2</sub>(t) ne sont pas clairement identifiés (pas d'appel à <code>plt.legend()</code> sur ce graphe) ; il n'y a pas de titre ; les bornes verticales (±1,5·A1) coupent la courbe s2, d'amplitude A2 = 5. Sur le graphe de droite, l'échelle (0-1,5 ms) est bien trop resserrée par rapport à la période réelle (T = 5 ms), et il n'y a pas de légende sur les axes.</p>
             <p style="margin:0 0 8px;"><strong>Correction des lignes de code :</strong></p>
             <pre style="font-family:'Outfit',monospace;font-size:0.78rem;white-space:pre-wrap;line-height:1.7;background:white;border:1px solid var(--gris-bord);border-radius:6px;padding:12px;margin:0 0 10px;">10  <strong>T = 5</strong>  # Période en ms (T = 1/f = 1/200 = 5,00×10⁻³ s = 5,00 ms)
 17  <strong>t = np.linspace(0,15,1000)</strong>  # 3 périodes, échantillonnage fin pour un tracé lisse
@@ -3596,7 +3596,7 @@ plt.show()</pre>
     plt.plot(t,s2,label='$s_{2}(t)$')
 28  <strong>plt.xlim(0,15)</strong>
     A=A1+A2
-    plt.ylim(-1.5*A1,1.5*A1)
+    <strong>plt.ylim(-1.5*A2,1.5*A2)</strong> # A2 > A1 : s2 n'est plus coupée
     <strong>plt.xlabel('$t$ (en ms)')</strong>
     plt.ylabel('Amplitude (en mV)')
     <strong>plt.title('Signaux à ajouter')</strong>
@@ -4494,7 +4494,7 @@ function ex41BuildFixedCode(v) {
     "plt.plot(t,s2,label='$s_{2}(t)$')",
     "plt.xlim(" + v.gxmin + "," + v.gxmax + ")",
     "A=A1+A2",
-    "plt.ylim(-1.5*A1,1.5*A1)",
+    "plt.ylim(-1.5*A2,1.5*A2)",
     "plt.xlabel(" + v.gxlabel + ")",
     "plt.ylabel('Amplitude (en mV)')",
     "plt.title(" + v.gtitre + ")",
