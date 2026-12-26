@@ -837,7 +837,7 @@
         <div class="info-box orange" style="margin:0">
           <b>🔬 L'énigme de 1887</b><br>
           Heinrich Hertz observe qu'une plaque de zinc exposée à de la lumière UV émet des particules chargées.
-          L'intensité lumineuse ne change rien : seule la <em>couleur</em> (fréquence) compte. La physique classique est incapable d'expliquer ce fait.
+          En 1902, Philipp Lenard montre que l'énergie des électrons émis ne dépend pas de l'intensité lumineuse, mais de la fréquence de la lumière. La physique classique est incapable d'expliquer ce fait.
         </div>
         <div class="info-box bleu" style="margin:0">
           <b>💡 La révolution d'Einstein (1905)</b><br>
@@ -902,7 +902,7 @@
         <!-- Panneaux de contenu, initialement masqués -->
         <div id="f1887" style="display:none;border-top:1.5px solid #FDF0E8;background:#FFFBEB;border-radius:0 0 10px 10px;padding:.75rem 1rem;font-family:'Nunito',sans-serif;font-size:.85rem;color:#8A4A1F;line-height:1.65;animation:fadeUp .25s ease">
           <b>🔬 1887 — Heinrich Hertz</b><br>
-          En étudiant la propagation des ondes électromagnétiques, Hertz observe qu'une plaque de zinc irradiée par de la lumière ultraviolette émet spontanément des particules chargées. Il constate que seule la <em>fréquence</em> de la lumière importe, pas son intensité : la physique classique (ondulatoire) est incapable d'expliquer ce phénomène — c'est « l'énigme de 1887 ».
+          En étudiant la propagation des ondes électromagnétiques, Hertz observe qu'une plaque de zinc irradiée par de la lumière ultraviolette émet spontanément des particules chargées. En 1902, Philipp Lenard montre que l'énergie des électrons émis dépend de la fréquence de la lumière, et non de son intensité : la physique classique (ondulatoire) est incapable d'expliquer ce phénomène, observé dès 1887.
         </div>
         <div id="f1905" style="display:none;border-top:1.5px solid #B8D4EC;background:#E8F1F8;border-radius:0 0 10px 10px;padding:.75rem 1rem;font-family:'Nunito',sans-serif;font-size:.85rem;color:#1e4466;line-height:1.65;animation:fadeUp .25s ease">
           <b>💡 1905 — Albert Einstein</b><br>
@@ -914,7 +914,7 @@
         </div>
         <div id="f2024" style="display:none;border-top:1.5px solid #F3EDF9;background:#F3EDF9;border-radius:0 0 10px 10px;padding:.75rem 1rem;font-family:'Nunito',sans-serif;font-size:.85rem;color:#5C3680;line-height:1.65;animation:fadeUp .25s ease">
           <b>🚀 2024 — Tandem pérovskite/silicium</b><br>
-          Le record de rendement pour une cellule tandem pérovskite/silicium dépasse <b>33 %</b>, franchissant la limite théorique de Shockley-Queisser (~29 %) pour une jonction simple. En combinant deux matériaux aux gaps complémentaires (Si ≈ 1,12 eV ; pérovskite ≈ 1,7 eV), ces cellules absorbent un spectre solaire plus large — une révolution en cours pour la filière solaire.
+          Le record de rendement pour une cellule tandem pérovskite/silicium dépasse <b>33 %</b>, franchissant la limite théorique d'une cellule au silicium seul (~29 %) et même la limite de Shockley-Queisser (~33 %) d'une jonction simple. En combinant deux matériaux aux gaps complémentaires (Si ≈ 1,12 eV ; pérovskite ≈ 1,7 eV), ces cellules absorbent un spectre solaire plus large — une révolution en cours pour la filière solaire.
         </div>
       </div>
     </div>
@@ -1197,7 +1197,7 @@
           <div class="mat-icon">🟣</div>
           <div class="mat-name">GaAs (arséniure de gallium)</div>
           <div class="mat-eg">Eg = 1.43 eV</div>
-          <div class="mat-eff">η ≈ 28–34 %</div>
+          <div class="mat-eff">η ≈ 25–29 %</div>
         </div>
         <div class="mat-card" onclick="selectMat('cdte')" id="mc-cdte">
           <div class="mat-icon">🟤</div>
@@ -1209,7 +1209,7 @@
           <div class="mat-icon">🟡</div>
           <div class="mat-name">Pérovskite (CH₃NH₃PbI₃)</div>
           <div class="mat-eg">Eg = 1.55 eV</div>
-          <div class="mat-eff">η ≈ 25–33 %</div>
+          <div class="mat-eff">η ≈ 20–27 %</div>
         </div>
         <div class="mat-card" onclick="selectMat('cigs')" id="mc-cigs">
           <div class="mat-icon">🟠</div>
@@ -1232,7 +1232,7 @@
             style="width:100%;display:flex;justify-content:space-between;align-items:center;
                    padding:.75rem 1.1rem;background:#FDF0E8;border:none;cursor:pointer;
                    font-family:var(--sans);font-size:.9rem;font-weight:700;color:#8A4A1F;text-align:left">
-            <span>📊 Pourquoi la courbe a-t-elle le même aspect quelques soit le matériau choisi ?</span>
+            <span>📊 Pourquoi la courbe a-t-elle le même aspect quel que soit le matériau choisi ?</span>
             <span id="acc-courbe-icon" style="font-size:1rem;transition:transform .25s">▼</span>
           </button>
           <div id="acc-courbe" style="display:none;padding:.9rem 1.1rem;background:#fffbeb;
@@ -2391,7 +2391,7 @@
             </div>
 
             <p class="act-q">
-              Le travail d'extraction du zinc vaut W<sub>e</sub> = 3,4 eV.
+              Le travail d'extraction du zinc vaut W<sub>e</sub> = 4,33 eV.
             </p>
 
             <p class="act-q">
@@ -2421,9 +2421,9 @@
             <button class="btn-correction2" onclick="toggleCorrection(this)">Voir la correction</button>
             <div class="correction-box" id="cor-ex29">
               <p><strong>a.</strong> Dans le modèle particulaire, un faisceau lumineux est un flux de photons d'énergie E = h·ν. Un photon incident ne peut arracher un électron du zinc que si son énergie est supérieure ou égale au travail d'extraction W<sub>e</sub> : h·ν ≥ W<sub>e</sub>. Dans ce cas, l'électron est éjecté avec une énergie cinétique E<sub>c</sub> = h·ν − W<sub>e</sub> ; sinon (h·ν &lt; W<sub>e</sub>), aucun électron n'est éjecté, quelle que soit l'intensité lumineuse — un comportement que seul le modèle particulaire (et non ondulatoire) de la lumière permet d'expliquer.</p>
-              <p><strong>b.</strong> W<sub>e</sub> = 3,4 × 1,6×10⁻¹⁹ = 5,44×10⁻¹⁹ J. ν₀ = W<sub>e</sub>/h = 5,44×10⁻¹⁹ / 6,63×10⁻³⁴ ≈ <strong>8,2×10¹⁴ Hz</strong>. λ₀ = c/ν₀ = 3,00×10⁸ / 8,2×10¹⁴ ≈ 3,66×10⁻⁷ m, soit <strong>λ₀ ≈ 366 nm</strong>.</p>
+              <p><strong>b.</strong> W<sub>e</sub> = 4,33 × 1,6×10⁻¹⁹ = 6,93×10⁻¹⁹ J. ν₀ = W<sub>e</sub>/h = 6,93×10⁻¹⁹ / 6,63×10⁻³⁴ ≈ <strong>1,045×10¹⁵ Hz</strong>. λ₀ = c/ν₀ = 3,00×10⁸ / 1,045×10¹⁵ ≈ 2,87×10⁻⁷ m, soit <strong>λ₀ ≈ 287 nm</strong>.</p>
               <p><strong>c.</strong> Énergie du photon UV incident : E = h·c/λ = (6,63×10⁻³⁴ × 3,00×10⁸) / (254×10⁻⁹) ≈ 7,83×10⁻¹⁹ J ≈ 4,89 eV.</p>
-              <p>E<sub>c,max</sub> = E − W<sub>e</sub> ≈ 4,89 − 3,4 ≈ <strong>1,49 eV</strong> (soit environ 2,39×10⁻¹⁹ J).</p>
+              <p>E<sub>c,max</sub> = E − W<sub>e</sub> ≈ 4,89 − 4,33 ≈ 0,56 eV (soit environ 9,0×10⁻²⁰ J).</p>
               <p><strong>d.</strong> Le verre ordinaire absorbe fortement les rayonnements ultraviolets, contrairement à la lumière visible qu'il transmet. En interposant une plaque de verre entre la lampe à vapeur de mercure et la plaque de zinc, le rayonnement UV à 254 nm est absorbé par le verre et n'atteint plus la plaque de zinc : seule une lumière résiduelle de fréquence inférieure à la fréquence seuil ν₀ du zinc parvient jusqu'à la plaque, ce qui explique l'arrêt de l'effet photoélectrique.</p>
             </div>
           </div>
@@ -2618,7 +2618,7 @@ plt.show()</pre>
               <strong>d.</strong> Préciser si le résultat de la mesure est compatible avec la valeur 6,63×10⁻³⁴ J·s retenue par les scientifiques. Conclure quant à la validité des hypothèses évoquées en a.
               <button class="btn-indice" onclick="toggleIndice2(this,'ind-ex32d')">💡 Indice</button>
             </p>
-            <div class="indice-box" id="ind-ex32d">Deux valeurs sont compatibles si leurs intervalles [valeur − incertitude ; valeur + incertitude] se recouvrent. Vérifiez si 6,63×10⁻³⁴ J·s appartient à l'intervalle [h − u(h) ; h + u(h)] obtenu.</div>
+            <div class="indice-box" id="ind-ex32d">Calculez le quotient |h − h<sub>réf</sub>| / u(h), avec h<sub>réf</sub> = 6,63×10⁻³⁴ J·s : si sa valeur est inférieure à 2, le résultat de la mesure est compatible avec la valeur de référence.</div>
 
             <p class="act-q">
               <strong>e.</strong> Citer des applications actuelles, autres que la DEL, mettant en jeu l'interaction lumière-matière.
@@ -2669,7 +2669,7 @@ plt.show()</pre>
               <button class="btn-run-py" onclick="runPyCode('code-ex32-prof','out-ex32-prof',this)">▶ Exécuter</button>
               <div class="py-output" id="out-ex32-prof"></div>
 
-              <p><strong>d.</strong> La simulation donne h ≈ 6,10×10⁻³⁴ J·s avec une incertitude-type u(h) de l'ordre de 2 à 3×10⁻³⁵ J·s (l'intervalle exact dépend du tirage aléatoire). La valeur de référence 6,63×10⁻³⁴ J·s <strong>n'appartient pas</strong> à l'intervalle [h − u(h) ; h + u(h)] obtenu : la mesure n'est donc <strong>pas compatible</strong> avec la valeur scientifique retenue. Cela remet en cause au moins une des hypothèses simplificatrices formulées en a) — en particulier l'hypothèse d'une conversion totale de l'énergie électrique en énergie lumineuse (une DEL réelle dissipe une partie de l'énergie sous forme de chaleur) et celle d'une émission parfaitement monochromatique.</p>
+              <p><strong>d.</strong> La simulation donne h ≈ 6,10×10⁻³⁴ J·s avec une incertitude-type u(h) ≈ 2,9×10⁻³⁵ J·s. On calcule : |h − h<sub>réf</sub>| / u(h) = |6,10 − 6,63|×10⁻³⁴ / (2,9×10⁻³⁵) ≈ 1,8. Ce quotient est inférieur à 2 : le résultat de la mesure est compatible avec la valeur de référence, et les hypothèses formulées en a) sont acceptables compte tenu des incertitudes. L'écart reste toutefois proche de la limite : il peut s'expliquer par les approximations faites — l'hypothèse d'une conversion totale de l'énergie électrique en énergie lumineuse (une DEL réelle dissipe une partie de l'énergie sous forme de chaleur) et celle d'une émission parfaitement monochromatique.</p>
               <p><strong>e.</strong> D'autres applications mettant en jeu l'interaction lumière-matière : les capteurs de lumière (cellule photoélectrique, photomultiplicateur, photorésistance, photodiode), les cellules photovoltaïques (production d'électricité), et les spectroscopies UV-visible et infrarouge (analyse de la matière) — voir Activité 2.</p>
             </div>
           </div>
@@ -2966,11 +2966,11 @@ const MATS_PV = [
     desc:'Cellule standard haut de gamme. Silicium purifié à 99,9999 %, réseau cristallin parfait. Eg = 1,12 eV → λmax ≈ 1 107 nm (IR proche).' },
   { id:'si-poly',  icon:'🔵', name:'Si polycristallin', Eg:1.12, eff:'16–20 %', lmax:1107, color:'#5B8FB9',
     desc:'Cellules bleutées classiques. Même Eg que le monocristallin mais rendement réduit par les joints de grains.' },
-  { id:'gaas',     icon:'🟣', name:'GaAs (arséniure de gallium)', Eg:1.43, eff:'28–34 %', lmax:867, color:'#7c3aed',
+  { id:'gaas',     icon:'🟣', name:'GaAs (arséniure de gallium)', Eg:1.43, eff:'25–29 %', lmax:867, color:'#7c3aed',
     desc:'Semiconducteur III-V. Eg direct → excellent absorbeur. Utilisé dans les satellites et concentrateurs solaires. λmax ≈ 867 nm.' },
   { id:'cdte',     icon:'🟤', name:'CdTe (tellurure de cadmium)', Eg:1.44, eff:'18–22 %', lmax:861, color:'#92400e',
     desc:'Couche mince, faible coût. Eg ≈ 1,44 eV, proche de l\'optimum théorique Shockley-Queisser. λmax ≈ 861 nm.' },
-  { id:'perov',    icon:'🟡', name:'Pérovskite (CH₃NH₃PbI₃)', Eg:1.55, eff:'25–33 %', lmax:800, color:'#b45309',
+  { id:'perov',    icon:'🟡', name:'Pérovskite (CH₃NH₃PbI₃)', Eg:1.55, eff:'20–27 %', lmax:800, color:'#b45309',
     desc:'Technologie émergente, Eg modulable (1,1–2,3 eV). Rendement en forte progression depuis 2012. λmax ≈ 800 nm.' },
   { id:'cigs',     icon:'🟠', name:'CIGS (Cu-In-Ga-Se)', Eg:1.15, eff:'20–23 %', lmax:1078, color:'#ea580c',
     desc:'Couche mince flexible. Eg ajustable de 1,05 à 1,67 eV selon rapport In/Ga. Bonne absorption, faible quantité de matière.' },
@@ -4818,7 +4818,7 @@ const MAT_EXPLAIN = {
     Son gap est dit <b>direct</b> : un photon peut exciter un électron sans transfert d'impulsion supplémentaire,
     ce qui en fait un <b>absorbeur très efficace</b> avec une très fine couche de matériau.<br><br>
     <b>Eg ≈ 1,43 eV</b> → λmax ≈ 867 nm, proche de l'optimum théorique de Shockley-Queisser (~1,34 eV).<br>
-    <b>Rendement record : 28–34 %</b> (et plus de 40 % en configuration multi-jonction).<br>
+    <b>Rendement : 25–29 %</b> (et plus de 40 % en configuration multi-jonction).<br>
     <b>Inconvénient :</b> arsenic toxique, gallium rare → coût très élevé.<br>
     <b>Exemples concrets :</b> panneaux des satellites (ISS, télécommunications), concentrateurs solaires dans les centrales à miroirs.`,
 
@@ -4836,7 +4836,7 @@ const MAT_EXPLAIN = {
     Les pérovskites sont des matériaux de structure cristalline ABX₃ (A = cation organique, B = Pb, X = halogène).
     Leur atout majeur : le <b>gap est modulable</b> de 1,1 à 2,3 eV selon la composition chimique,
     permettant d'optimiser l'absorption pour chaque usage ou de les empiler en multi-jonction.<br><br>
-    <b>Progression spectaculaire :</b> rendement de 3 % en 2009 → 25–33 % en 2024, une progression sans précédent en photovoltaïque.<br>
+    <b>Progression spectaculaire :</b> rendement de 4 % en 2009 → environ 26 % en 2024 (plus de 33 % en tandem avec le silicium), une progression sans précédent en photovoltaïque.<br>
     <b>Inconvénients :</b> instabilité à l'humidité et à la chaleur, présence de plomb toxique, durée de vie encore limitée en conditions réelles.<br>
     <b>Recherche active :</b> pérovskites sans plomb, encapsulation améliorée, association avec le silicium (tandem Si/pérovskite > 33 %).`,
 
