@@ -1670,7 +1670,7 @@
           <rect x="460" y="94" width="20" height="14" rx="1.5" fill="#0F172A"/>
           <text x="470" y="104" text-anchor="middle" font-size="8" font-weight="700" fill="#86EFAC" font-family="Consolas, monospace">Iλ</text>
         </svg>
-        <div class="etape-msg-box">La lumière blanche (polychromatique) émise par la source est décomposée par le système dispersif. Le diaphragme ne laisse passer qu'une bande étroite de longueurs d'onde autour de λ : c'est cette radiation, d'intensité <strong>I₀,λ</strong> (faisceau large), qui traverse l'échantillon. En sortie, le faisceau est <strong>plus étroit</strong> : une partie de l'énergie lumineuse a été absorbée par l'échantillon. Le photodétecteur mesure cette intensité transmise <strong>Iλ</strong> (grandeur détectée, affichée), ce qui permet de calculer l'absorbance A à cette longueur d'onde.</div>
+        <div class="etape-msg-box">La lumière blanche (polychromatique) émise par la source est décomposée par le système dispersif. Le diaphragme ne laisse passer qu'une bande étroite de longueurs d'onde autour de λ : c'est cette radiation, d'intensité <strong>I₀,λ</strong> (faisceau large), qui traverse l'échantillon. En sortie, le faisceau est <strong>moins intense</strong> : une partie de l'énergie lumineuse a été absorbée par l'échantillon. Le photodétecteur mesure cette intensité transmise <strong>Iλ</strong> (grandeur détectée, affichée), ce qui permet de calculer l'absorbance A à cette longueur d'onde.</div>
       </div>
     </div>
 
@@ -1685,7 +1685,7 @@
         A = ε(λ) × l × C
         <div class="legend">ε(λ) : coefficient d'absorption molaire (L·mol⁻¹·cm⁻¹) · l : épaisseur traversée (cm) · C : concentration (mol·L⁻¹)</div>
       </div>
-      <p>Il faut <strong>C &lt; 0,1 mol·L⁻¹</strong> pour éviter la saturation du spectrophotomètre (A &gt; 2 et I<sub>transmis</sub> &lt; 1 %) : c'est le <strong>domaine de validité</strong> de la loi. Si plusieurs espèces colorées sont présentes en solution, leurs absorbances s'additionnent : A = ΣA<sub>i</sub> = Σε<sub>i</sub>·l·C<sub>i</sub>.</p>
+      <p>Il faut <strong>une solution suffisamment diluée (en général C ≲ 10⁻² mol·L⁻¹)</strong> pour éviter la saturation du spectrophotomètre (A &gt; 2 et I<sub>transmis</sub> &lt; 1 %) : c'est le <strong>domaine de validité</strong> de la loi. Si plusieurs espèces colorées sont présentes en solution, leurs absorbances s'additionnent : A = ΣA<sub>i</sub> = Σε<sub>i</sub>·l·C<sub>i</sub>.</p>
     </div>
 
     <div class="activite-card">
@@ -1785,7 +1785,7 @@ print("Coefficient d'absorption molaire epsilon =", epsilon, "L.mol^-1.cm^-1")</
 
     <div class="def-card">
       <h3>Principe de la spectroscopie IR</h3>
-      <p>La spectroscopie IR repose sur le même principe que la spectroscopie UV-visible, mais dans le domaine de longueur d'onde 2500 – 25000 nm : le rayonnement électromagnétique interagit avec les <strong>liaisons covalentes</strong> de la molécule. Celle-ci subit alors des mouvements de vibration d'<strong>élongation</strong> ou de <strong>déformation</strong> ; certaines liaisons absorbent de l'énergie et changent de fréquence de vibration, faisant apparaître des <strong>bandes d'absorption</strong> dans le spectre.</p>
+      <p>La spectroscopie IR repose sur le même principe que la spectroscopie UV-visible, mais dans le domaine de longueur d'onde 2500 – 25000 nm : le rayonnement électromagnétique interagit avec les <strong>liaisons covalentes</strong> de la molécule. Celle-ci subit alors des mouvements de vibration d'<strong>élongation</strong> ou de <strong>déformation</strong> ; chaque type de liaison absorbe le rayonnement à des nombres d'onde caractéristiques, faisant apparaître des <strong>bandes d'absorption</strong> dans le spectre.</p>
 
       <div class="anim-canvas-wrap">
         <div class="anim-canvas-title">Modes de vibration d'une liaison</div>
@@ -2273,7 +2273,7 @@ print("Coefficient d'absorption molaire epsilon =", epsilon, "L.mol^-1.cm^-1")</
 
   <div class="formule-box">
     aA + bB → cC + dD &nbsp;&nbsp;⟹&nbsp;&nbsp; à l'équivalence : n₀(A)/a = n<sub>E</sub>(B)/b &nbsp;&nbsp;soit&nbsp;&nbsp; C<sub>A</sub>·V<sub>A</sub>/a = C<sub>B</sub>·V<sub>E</sub>/b
-    <div class="legend">Le repérage de l'équivalence d'un titrage dépend de la technique de suivi utilisée (onglet D).</div>
+    <div class="legend">Le repérage de l'équivalence d'un titrage dépend de la technique de suivi utilisée (partie « Suivi du titrage »).</div>
   </div>
 
   <div class="exo-card">
@@ -2308,7 +2308,7 @@ print("Coefficient d'absorption molaire epsilon =", epsilon, "L.mol^-1.cm^-1")</
       <li><span class="protocole-num">4</span><span>Utilise la relation à l'équivalence (C<sub>A</sub>·V<sub>A</sub>/a = C<sub>B</sub>·V<sub>E</sub>/b) pour déterminer la concentration ou la quantité de matière demandée par l'activité.</span></li>
     </ol>
 
-    <div class="remarque-box"><strong>Lien avec le cours :</strong> quelle que soit la grandeur suivie dans cette application (pH, conductivité, couleur), c'est toujours le <strong>changement de réactif limitant</strong> à l'équivalence qui provoque une rupture ou un saut caractéristique sur la courbe — tu retrouveras le détail de chaque méthode dans l'onglet <strong>D</strong>.</div>
+    <div class="remarque-box"><strong>Lien avec le cours :</strong> quelle que soit la grandeur suivie dans cette application (pH, conductivité, couleur), c'est toujours le <strong>changement de réactif limitant</strong> à l'équivalence qui provoque une rupture ou un saut caractéristique sur la courbe — tu retrouveras le détail de chaque méthode dans la partie <strong>« Suivi du titrage »</strong>.</div>
   </div>
 
   </div>
@@ -2362,7 +2362,7 @@ print("Coefficient d'absorption molaire epsilon =", epsilon, "L.mol^-1.cm^-1")</
       </div>
     </div>
 
-    <div class="remarque-box"><strong>Justification qualitative de la pente (capacité exigible) :</strong> avant l'équivalence, les ions H₃O⁺ (très mobiles, λ élevé) sont progressivement remplacés par des ions Na⁺ (moins mobiles) : la conductivité <strong>diminue</strong>. Après l'équivalence, les ions Na⁺ et HO⁻ (HO⁻ très mobile) s'accumulent en excès dans la solution sans être consommés : la conductivité <strong>augmente</strong>, avec une pente plus marquée. Le changement de pente à V = V<sub>E</sub> signale le changement de réactif limitant.</div>
+    <div class="remarque-box"><strong>Justification qualitative de la pente (capacité exigible) :</strong> avant l'équivalence, les ions H₃O⁺ (très mobiles, λ élevé) sont progressivement remplacés par des ions Na⁺ (moins mobiles) : la conductivité <strong>diminue</strong>. Après l'équivalence, les ions Na⁺ et HO⁻ (HO⁻ très mobile) s'accumulent en excès dans la solution sans être consommés : la conductivité <strong>augmente</strong>. Ici, la pente est un peu moins marquée (en valeur absolue) après l'équivalence qu'avant, car λ(HO⁻) + λ(Na⁺) &lt; λ(H₃O⁺) − λ(Na⁺). Le changement de pente à V = V<sub>E</sub> signale le changement de réactif limitant.</div>
 
     <div class="activite-card">
       <h3>💻 Programme à compléter — Simuler la courbe de titrage conductimétrique</h3>
@@ -3147,11 +3147,11 @@ print("Virage entre V =", V_virage_debut, "mL et V =", V_virage_fin, "mL")</text
           <button class="btn-corr-dark-ze" onclick="toggleCorrectionGen('ad4-correction','ad4-btn-corr')" id="ad4-btn-corr">▶ Voir la correction</button>
         </div>
         <div class="correction-dark-ze" id="ad4-correction">
-          <p><strong>1.</strong> L'indigo possède deux groupes caractéristiques C=O associés chacun à un N-H sur le même cycle (deux fonctions amide/lactame), de part et d'autre d'une double liaison C=C centrale conjuguée. L'indirubine ne possède qu'un seul groupe C=O associé à un N-H (une seule fonction amide), et un groupe hydroxyle -OH sur l'autre cycle à la place du second groupe C=O.</p>
+          <p><strong>1.</strong> L'indigo possède deux groupes carbonyle C=O (cétone) et deux groupes amine N-H, portés par les mêmes cycles, de part et d'autre d'une double liaison C=C centrale conjuguée. L'indirubine, sous la forme représentée dans le document 1, ne possède qu'un seul groupe carbonyle C=O, un seul groupe N-H, et un groupe hydroxyle -OH à la place du second groupe C=O. Remarque : l'indirubine existe surtout sous une autre forme, sans groupe -OH, qui possède deux groupes C=O et deux groupes N-H ; on raisonne ici sur la forme du document 1.</p>
           <p><strong>2a.</strong> Le spectre de l'échantillon A présente un maximum d'absorption vers 610-620 nm, très proche de celui du spectre de référence de l'indigo (document 2, λ<sub>max</sub> ≈ 610 nm). On peut donc faire l'hypothèse que l'échantillon A est de l'indigo. Le spectre de l'échantillon B présente un maximum différent, vers 550 nm : il ne correspond pas à celui de l'indigo.</p>
           <p><strong>2b.</strong> L'échantillon B absorbe principalement vers 550 nm, dans le vert : la couleur transmise (complémentaire) est donc le rouge-violacé (magenta), ce qui est cohérent avec la couleur rouge de l'indirubine en poudre (document 1). Cependant, on ne dispose pas de spectre de référence de l'indirubine pour comparer précisément la position du maximum d'absorption : le spectre UV-visible seul ne permet donc pas de confirmer avec certitude qu'il s'agit d'indirubine.</p>
           <p><strong>3a.</strong> Le spectre de référence de l'indigo synthétique (document 2) et le spectre expérimental de l'échantillon A ont la même allure générale et un maximum d'absorption situé à la même longueur d'onde (environ 610 nm). Cette correspondance valide l'hypothèse : l'échantillon A est bien de l'indigo.</p>
-          <p><strong>3b.</strong> Pour l'échantillon B, la table de données indique que la bande à 3 500 cm⁻¹ (large, forte) correspond à une liaison O-H, la bande à 3 250 cm⁻¹ (large, forte) à une liaison N-H, et les bandes à 1 650 cm⁻¹ et 1 620 cm⁻¹ (fines, fortes) à des liaisons C=O et C=C/N-H. La présence d'une bande O-H, absente dans la structure de l'indigo mais caractéristique de l'indirubine, valide l'hypothèse que l'échantillon B est de l'indirubine. Pour l'échantillon A, l'absence attendue d'une large bande O-H et la présence de bandes N-H et C=O cohérentes avec deux fonctions amide confirment qu'il s'agit bien d'indigo, qui ne possède pas de groupe hydroxyle.</p>
+          <p><strong>3b.</strong> Pour l'échantillon B, la table de données indique que la bande à 3 500 cm⁻¹ (large, forte) correspond à une liaison O-H, la bande à 3 250 cm⁻¹ (large, forte) à une liaison N-H, et les bandes à 1 650 cm⁻¹ et 1 620 cm⁻¹ (fines, fortes) à des liaisons C=O et C=C/N-H. La présence d'une bande O-H, absente dans la structure de l'indigo mais présente dans la forme de l'indirubine du document 1, valide l'hypothèse que l'échantillon B est de l'indirubine. Pour l'échantillon A, l'absence attendue d'une large bande O-H et la présence de bandes N-H et C=O cohérentes avec ses groupes amine et carbonyle confirment qu'il s'agit bien d'indigo, qui ne possède pas de groupe hydroxyle.</p>
           <p><strong>4.</strong> Une présentation orale réussie suit la progressivité de la démarche : observation initiale (couleur à peine visible sur le tissu), formulation d'une hypothèse grâce à la spectrophotométrie UV-visible (comparaison des λ<sub>max</sub>), puis validation croisée grâce aux spectres IR (présence ou absence du groupe O-H), pour conclure sur la nature des pigments utilisés par les teinturiers péruviens il y a 6 000 ans.</p>
         </div>
 
@@ -4036,7 +4036,7 @@ vEqv=2*n0/cB      # Calcul du volume équivalent (en mL)</pre>
             <p class="calc-step">c'<sub>S</sub> = (c×V<sub>éqv</sub>)/V<sub>S</sub> = (1,00×4,6)/50,0 ≈ 0,092 mol·L⁻¹</p>
             <p>Soit, pour la solution du bain d'électrolyse (avant dilution par 10) :</p>
             <p class="calc-step">c<sub>S</sub> = 10 × c'<sub>S</sub> ≈ <strong>0,92 mol·L⁻¹</strong></p>
-            <p style="font-size:.85rem;font-style:italic;color:var(--texte-leger);">Remarque : cet exercice présente une modalité de titrage alternative, par spectrophotométrie. Les points communs avec les titrages pH-métrique et conductimétrique sont à noter, puisque l'équivalence y est ici aussi déterminée au niveau d'une rupture de pente de la courbe.</p>
+            <p style="font-size:.85rem;font-style:italic;color:var(--texte-leger);">Remarque : cet exercice présente une modalité de titrage alternative, par spectrophotométrie. Les points communs avec les titrages pH-métrique et conductimétrique sont à noter, puisque l'équivalence y est ici aussi repérée par un changement marqué de la courbe : une rupture de pente comme en conductimétrie, alors qu'il s'agit d'un saut de pH en pH-métrie.</p>
           </div>
         </div>
 
@@ -4088,10 +4088,10 @@ vEqv=2*n0/cB      # Calcul du volume équivalent (en mL)</pre>
             <p><strong>2.</strong> Concentration en ion Ca²⁺ manquante dans l'aquarium :</p>
             <p class="calc-step">c<sub>manquante</sub> = c<sub>optimale</sub> − c<sub>mesurée</sub> = 400 − 360 = 40 mg·L⁻¹</p>
             <p class="calc-step">Masse de calcium manquante : m<sub>manquante</sub> = c<sub>manquante</sub> × V<sub>aquarium</sub> = 0,040 g·L⁻¹ × 100 L = 4,0 g</p>
-            <p>Exploitation du titrage (Doc. 2) : équation support H₃O⁺(aq) + HO⁻(aq) → H₂O(ℓ). À l'équivalence : n(HO⁻)<sub>début</sub> = n(H₃O⁺)<sub>éqv</sub>, soit c<sub>HO⁻</sub>×V₃ = c<sub>A</sub>×V<sub>A,éqv</sub> (le facteur de dilution à 100 mL n'intervient pas : les quantités de matière sont inchangées par une dilution).</p>
+            <p>Exploitation du titrage (Doc. 2) : équation support H₃O⁺(aq) + HO⁻(aq) → 2 H₂O(ℓ). À l'équivalence : n(HO⁻)<sub>début</sub> = n(H₃O⁺)<sub>éqv</sub>, soit c<sub>HO⁻</sub>×V₃ = c<sub>A</sub>×V<sub>A,éqv</sub> (le facteur de dilution à 100 mL n'intervient pas : les quantités de matière sont inchangées par une dilution).</p>
             <p class="calc-step">c<sub>HO⁻</sub> = (c<sub>A</sub>×V<sub>A,éqv</sub>)/V₃ = (100×9,0)/20,0 = 45 mmol·L⁻¹ = 4,5×10⁻² mol·L⁻¹</p>
             <p>D'après la stœchiométrie de Ca(OH)₂ (Ca(OH)₂ → Ca²⁺ + 2 HO⁻) :</p>
-            <p class="calc-step">c<sub>Ca²⁺</sub> = c<sub>HO⁻</sub>/2 = 4,5×10⁻²/2 ≈ 2,3×10⁻² mol·L⁻¹ (dans la solution saturée S₃, identique à l'eau saturée du Doc. 1)</p>
+            <p class="calc-step">c<sub>Ca²⁺</sub> = c<sub>HO⁻</sub>/2 = 4,5×10⁻²/2 ≈ 2,3×10⁻² mol·L⁻¹ (dans la solution saturée du Doc. 1, préparée avec Ca(OH)₂ seul ; on suppose qu'elle a la même concentration en HO⁻ que S₃. Dans S₃, cette relation n'est exacte que si Ca²⁺ et HO⁻ ont été introduits dans les proportions stœchiométriques, car S₃ contient aussi Cl⁻ et Na⁺)</p>
             <p class="calc-step">n<sub>manquant</sub>(Ca²⁺) = m<sub>manquante</sub>/M(Ca²⁺) = 4,0/40,0 = 0,10 mol</p>
             <p class="calc-step">V<sub>ajout</sub> = n<sub>manquant</sub>/c<sub>Ca²⁺</sub> = 0,10/2,3×10⁻² ≈ <strong>4,4 L</strong></p>
             <p><strong>Validation :</strong> ce volume semble cohérent par rapport au volume de l'aquarium (100 L). Le Doc. 1 décrit par ailleurs la préparation de 10 L de solution saturée : on s'attend donc à une valeur inférieure à 10 L, mais de l'ordre de grandeur de plusieurs litres — ce qui est bien le cas ici.</p>
@@ -4160,7 +4160,7 @@ vEqv=2*n0/cB      # Calcul du volume équivalent (en mL)</pre>
             <p><strong>1.</strong> Le spectre expérimental présente un maximum d'absorption unique vers λ ≈ 245 nm, avec une décroissance vers 0 au-delà de 290-300 nm. Cette allure (pic marqué autour de 240-250 nm) correspond à celle du spectre de référence du <strong>paracétamol</strong> (Doc. 2), et non à celle de l'ibuprofène (qui s'annule dès 240 nm) ni à celle de l'aspirine (qui ne présente pas de pic net, plutôt un plateau décroissant). <strong>Hypothèse : paracétamol.</strong></p>
             <p><strong>2.</strong> Le spectre IR fourni présente une bande large vers 3300-2700 cm⁻¹ (superposition des liaisons O-H phénol et N-H amide, toutes deux engagées dans des liaisons hydrogène) et une bande intense et fine caractéristique vers 1650-1660 cm⁻¹, typique d'un <strong>C=O d'amide</strong> (« bande amide I », à une position plus basse que celle d'un ester ou d'un acide carboxylique). Cette signature est cohérente avec la structure du paracétamol (groupe amide -NH-C(=O)-CH₃) et non avec celle de l'aspirine ou de l'ibuprofène (acides carboxyliques, sans fonction amide). Le spectre IR <strong>confirme</strong> l'hypothèse du paracétamol.</p>
             <p><strong>3.</strong> En supposant l'hypothèse vérifiée (paracétamol, 500 mg, M = 151,2 g·mol⁻¹) : c<sub>S</sub> = m/(M×V) = 0,500/(151,2×0,250) ≈ 1,32×10⁻² mol·L⁻¹. Pour obtenir V<sub>éqv</sub> ≈ 12-13 mL (milieu de l'intervalle [10;15] mL) avec c<sub>B</sub> = 0,100 mol·L⁻¹, il faut V = c<sub>B</sub>×V<sub>éqv</sub>/c<sub>S</sub> ≈ (0,100×12,5×10⁻³)/1,32×10⁻² ≈ 95 mL. On retient donc <strong>V = 100 mL</strong>, mesurable avec l'éprouvette graduée de 100 mL disponible (ce qui donnerait V<sub>éqv</sub> théorique ≈ 13,2 mL, bien dans l'intervalle demandé).</p>
-            <p><strong>4.</strong> Après montage (burette remplie de la solution d'hydroxyde de sodium, échantillon de V = 100 mL de S dans le bécher de 300 mL, sonde conductimétrique immergée, agitation magnétique), on ajoute la solution titrante par petits volumes croissants en relevant V<sub>B</sub> et σ à chaque ajout, jusqu'à dépasser nettement l'équivalence, puis on trace le nuage de points σ = f(V<sub>B</sub>) : on obtient une courbe en V, décroissante puis croissante, comme pour les titrages conductimétriques précédents.</p>
+            <p><strong>4.</strong> Après montage (burette remplie de la solution d'hydroxyde de sodium, échantillon de V = 100 mL de S dans le bécher de 300 mL, sonde conductimétrique immergée, agitation magnétique), on ajoute la solution titrante par petits volumes croissants en relevant V<sub>B</sub> et σ à chaque ajout, jusqu'à dépasser nettement l'équivalence, puis on trace le nuage de points σ = f(V<sub>B</sub>) : on obtient deux portions de droite croissantes : la conductivité augmente faiblement avant l'équivalence (le paracétamol, acide faible peu dissocié, est remplacé par les ions Na⁺ et sa base conjuguée), puis plus fortement après l'équivalence (excès d'ions Na⁺ et HO⁻). L'équivalence correspond à la rupture de pente.</p>
             <p><strong>5.</strong> D'après le nuage de points obtenu expérimentalement, la rupture de pente donne (à titre d'exemple) V<sub>éqv</sub> ≈ 13,2 mL.</p>
             <p class="calc-step">n(XH) dans l'échantillon (V = 100 mL) = c<sub>B</sub>×V<sub>éqv</sub> = 0,100×13,2×10⁻³ ≈ 1,32×10⁻³ mol</p>
             <p class="calc-step">n(XH) total dans les 250 mL de S = n(XH)<sub>échantillon</sub> × (V<sub>total</sub>/V) = 1,32×10⁻³ × (250/100) ≈ 3,30×10⁻³ mol</p>
@@ -4890,6 +4890,7 @@ document.getElementById('capToggle').addEventListener('click', () => {
   document.getElementById('capPanel').classList.toggle('open');
 });
 /* ════════ INDICE GÉNÉRIQUE (id) — pour activités à indices multiples ════════ */
+function toggleBox(id) { toggleIndice(id); }
 function toggleIndice(id) {
   document.getElementById(id).classList.toggle('visible');
 }
