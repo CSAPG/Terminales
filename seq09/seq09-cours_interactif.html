@@ -1931,7 +1931,7 @@
       <p><strong>Le modèle du gaz parfait est adapté aux gaz de faible pression et dont les entités ponctuelles n'interagissent pas.</strong> Donc si la pression et la masse volumique du gaz sont trop importantes, le modèle du gaz parfait n'est plus adapté.</p>
       <ul style="margin-top:8px;">
         <li>Le gaz n'est pas modélisable par un gaz parfait lorsque l'on tient compte des interactions entre entités (interactions électriques de type Van der Waals ou liaisons hydrogène) : elles ne sont alors plus ponctuelles, on les modélise souvent par des sphères.</li>
-        <li>Ce modèle permet de décrire le comportement d'un gaz réel <strong>dilué</strong>, car la distance entre particules est suffisamment grande (de l'ordre du micromètre) pour qu'on puisse négliger les interactions électrostatiques entre elles.</li>
+        <li>Ce modèle permet de décrire le comportement d'un gaz réel <strong>dilué</strong>, car la distance entre particules est suffisamment grande (quelques nanomètres, soit environ dix fois la taille des molécules) pour qu'on puisse négliger les interactions électrostatiques entre elles.</li>
       </ul>
     </div>
 
@@ -2038,7 +2038,7 @@
       <h3>Énergie totale d'un système</h3>
       <p>C'est la somme des énergies à l'échelle macroscopique et à l'échelle microscopique :</p>
       <div class="formule-box">E<sub>tot</sub> = E<sub>c</sub> + E<sub>p</sub> + U</div>
-      <p>Au repos, l'énergie macroscopique est constante (E<sub>c</sub> + E<sub>p</sub> = 0). Donc la variation de l'énergie totale d'un système au repos à l'échelle macroscopique est égale à sa variation d'énergie interne :</p>
+      <p>Au repos, l'énergie macroscopique ne varie pas (ΔE<sub>c</sub> + ΔE<sub>p</sub> = 0). Donc la variation de l'énergie totale d'un système au repos à l'échelle macroscopique est égale à sa variation d'énergie interne :</p>
       <div class="formule-box">ΔE<sub>tot</sub> = ΔU</div>
     </div>
 
@@ -2297,7 +2297,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
           <textarea class="predict-textarea" placeholder="La valeur théorique est / n'est pas compatible avec la mesure car..."></textarea>
           <button class="btn-correction" onclick="toggleCorrection(this)">✅ Voir une méthode de conclusion</button>
           <div class="correction">
-            <p>On compare l'écart |c<sub>exp</sub> − c<sub>théo</sub>| à l'incertitude u(c<sub>métal</sub>) : si |c<sub>exp</sub> − c<sub>théo</sub>| ≤ u(c<sub>métal</sub>), les deux valeurs sont <strong>compatibles</strong> (l'écart peut s'expliquer par la seule dispersion statistique des mesures). Si l'écart est supérieur à u(c<sub>métal</sub>), l'incertitude de type A seule ne suffit pas à l'expliquer : il existe probablement une <strong>erreur systématique</strong>, par exemple des pertes thermiques vers l'extérieur (calorimètre pas parfaitement isolé), qui n'est pas prise en compte par l'incertitude de type A calculée ici.</p>
+            <p>On calcule le quotient |c<sub>exp</sub> − c<sub>théo</sub>| / u(c<sub>métal</sub>) : s'il est inférieur à 2, les deux valeurs sont compatibles (l'écart peut s'expliquer par la seule dispersion statistique des mesures). S'il est supérieur à 2, l'incertitude de type A seule ne suffit pas à l'expliquer : il existe probablement une <strong>erreur systématique</strong>, par exemple des pertes thermiques vers l'extérieur (calorimètre pas parfaitement isolé), qui n'est pas prise en compte par l'incertitude de type A calculée ici.</p>
           </div>
         </div>
       </div>
@@ -2435,7 +2435,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
       <div class="correction">
         <div class="calc-step">R<sub>th</sub> = e / (λ×S) = 5,0×10⁻³ / (1,2 × 1,0) ≈ 4,17×10⁻³ K·W⁻¹</div>
         <div class="calc-step">ɸ = (T<sub>c</sub> − T<sub>f</sub>) / R<sub>th</sub> = (19 − 6) / 4,17×10⁻³ ≈ 3 120 W</div>
-        <div class="calc-step">Une double fenêtre (deux vitrages séparés par 10 cm d'air, isolant) augmente fortement R<sub>th</sub> total et réduit le flux : intérêt à la fois énergétique.</div>
+        <div class="calc-step">Une double fenêtre (deux vitrages séparés par 10 cm d'air, isolant) augmente fortement R<sub>th</sub> total et réduit le flux : son intérêt est donc énergétique.</div>
       </div>
     </div>
 
@@ -2639,7 +2639,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
 
     <div class="def-card">
       <h3>Loi de Stefan-Boltzmann</h3>
-      <p>Tout corps de température non nulle perd de l'énergie par rayonnement. La loi de Stefan-Boltzmann définit la relation entre le flux thermique par unité de surface d'un objet et sa température, l'objet étant considéré comme un « corps noir » (objet idéal qui émet sous forme de rayonnement toute l'énergie qu'il reçoit).</p>
+      <p>Tout corps de température non nulle perd de l'énergie par rayonnement. La loi de Stefan-Boltzmann définit la relation entre le flux thermique par unité de surface d'un objet et sa température, l'objet étant considéré comme un « corps noir » (objet idéal qui absorbe tout le rayonnement qu'il reçoit, quelle que soit la longueur d'onde, et dont l'émission ne dépend que de sa température).</p>
       <div class="formule-box">F = σ × T⁴
         <div class="legend">F : flux thermique par unité de surface (W·m⁻²) · T : température du corps noir (K) · σ = 5,67×10⁻⁸ W·m⁻²·K⁻⁴ (constante de Stefan-Boltzmann)</div>
       </div>
@@ -2712,7 +2712,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
       <div class="num-feedback" id="b3-ex5-fb"></div>
       <button class="btn-correction" onclick="toggleCorrection(this)">✅ Voir la correction</button>
       <div class="correction">
-        <div class="calc-step">T<sub>T</sub> = [2(1−A)φ<sub>S</sub> / ((2−α)k)]<sup>1/4</sup> = [2×0,70×342 / ((2−0,77)×5,67×10⁻⁸)]<sup>1/4</sup> = [478,8 / (6,96×10⁻⁸)]<sup>1/4</sup> ≈ 288 K (≈ 15 °C)</div>
+        <div class="calc-step">T<sub>T</sub> = [2(1−A)φ<sub>S</sub> / ((2−α)k)]<sup>1/4</sup> = [2×0,70×342 / ((2−0,77)×5,67×10⁻⁸)]<sup>1/4</sup> = [478,8 / (6,97×10⁻⁸)]<sup>1/4</sup> ≈ 288 K (≈ 15 °C)</div>
       </div>
 
       <div class="exo-enonce" style="margin-top:16px;">3. Comparer les deux résultats et conclure sur l'amplitude de l'effet de serre naturel terrestre.</div>
@@ -3141,7 +3141,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
     <button class="btn-correction" onclick="var c=this.nextElementSibling; c.classList.toggle('visible'); this.textContent = c.classList.contains('visible') ? '▼ Masquer la correction' : '▶ Voir la correction';">▶ Voir la correction</button>
     <div class="correction">
       <p><strong>1.</strong> Modèle A (aucune grandeur autre que φ<sub>S</sub> et φ<sub>E</sub>) se réfère uniquement au Doc 2 (corps noir, loi de Stefan-Boltzmann). Modèle B (fait intervenir A) se réfère aux Doc 2 et 3 (corps noir + albédo). Modèle C (fait intervenir α) se réfère aux Doc 2 et 4 (corps noir + effet de serre).</p>
-      <p><strong>2.a</strong> — Modèle A : à l'équilibre radiatif, φ<sub>E</sub> = φ<sub>S</sub> = <strong>350 W·m⁻²</strong>. D'après la loi de Stefan-Boltzmann, T<sub>T,A</sub> = (φ<sub>E</sub>/σ)^(1/4) = (350/5,67×10⁻⁸)^(1/4) ≈ <strong>280 K</strong> (soit environ <strong>7 °C</strong>). Ce modèle, qui ne tient compte ni de l'albédo ni de l'effet de serre, surestime largement la température réelle moyenne de la Terre (environ 15 °C) — mais reste étonnamment proche, ce qui montre que les deux effets négligés se compensent partiellement en réalité.</p>
+      <p><strong>2.a</strong> — Modèle A : à l'équilibre radiatif, φ<sub>E</sub> = φ<sub>S</sub> = <strong>350 W·m⁻²</strong>. D'après la loi de Stefan-Boltzmann, T<sub>T,A</sub> = (φ<sub>E</sub>/σ)^(1/4) = (350/5,67×10⁻⁸)^(1/4) ≈ <strong>280 K</strong> (soit environ <strong>7 °C</strong>). Ce modèle, qui ne tient compte ni de l'albédo ni de l'effet de serre, sous-estime d'environ 8 °C la température moyenne réelle de la Terre (environ 15 °C) — il en reste toutefois étonnamment proche, ce qui montre que les deux effets négligés se compensent partiellement en réalité.</p>
       <p><strong>2.b</strong> — <em>Modèle B</em> (albédo seul) : à l'équilibre, φ<sub>E</sub> = (1−A)·φ<sub>S</sub>. Avec A ≈ 0,3 : φ<sub>E</sub> = 0,7×350 = 245 W·m⁻², d'où T<sub>T,B</sub> = (245/σ)^(1/4) ≈ <strong>256 K</strong> (soit environ <strong>−17 °C</strong>). En ne tenant compte que de la réflexion du rayonnement solaire (sans effet de serre), ce modèle sous-estime fortement la température réelle : il correspond en fait à la température de rayonnement effective de la Terre vue depuis l'espace, bien plus basse que la température de surface.<br>
       <em>Modèle C</em> (effet de serre seul) : à l'équilibre, le flux qui s'échappe réellement vers l'espace doit égaler φ<sub>S</sub> : (1−α/2)·φ<sub>E</sub> = φ<sub>S</sub>, soit φ<sub>E</sub> = φ<sub>S</sub>/(1−α/2). Avec α = 0,75 : φ<sub>E</sub> = 350/0,625 = 560 W·m⁻², d'où T<sub>T,C</sub> = (560/σ)^(1/4) ≈ <strong>315 K</strong> (soit environ <strong>42 °C</strong>). En ne tenant compte que de l'effet de serre (sans albédo), ce modèle surestime fortement la température réelle.</p>
       <p><strong>3.</strong> Les deux modèles donnent des résultats opposés et tous deux éloignés de la réalité (−17 °C pour B, +42 °C pour C, contre environ +15 °C réellement observés) : cela montre qu'aucun des deux effets, pris isolément, ne suffit à rendre compte du bilan radiatif réel de la Terre — les deux phénomènes doivent être combinés.</p>
@@ -4258,7 +4258,7 @@ print("ecart relatif =", round(ecart_relatif, 1), "%")</textarea>
               <div class="calc-step">θ<sub>f</sub> = (m₁×θ₁ + m₂×θ₂) / (m₁+m₂) = (95×20 + 71×50) / (95+71)</div>
               <div class="calc-step">θ<sub>f</sub> ≈ <strong>32,8 °C</strong></div>
 
-              <p style="margin-top:10px;"><strong>c.</strong> La température mesurée (31,3 °C) est <strong>inférieure</strong> à la température théorique calculée en négligeant le calorimètre (32,8 °C), d'environ 1,5 °C. Cet écart montre que le calorimètre n'est pas parfaitement isolé, ou plus précisément que le récipient lui-même (vase intérieur, couvercle, agitateur) absorbe une partie de l'énergie thermique cédée par l'eau chaude, ce qui abaisse la température finale par rapport à la prévision qui ne considérait que les deux échantillons d'eau.</p>
+              <p style="margin-top:10px;"><strong>c.</strong> La température mesurée (31,3 °C) est <strong>inférieure</strong> à la température théorique calculée en négligeant le calorimètre (32,8 °C), d'environ 1,5 °C. Le calorimètre étant supposé parfaitement isolé, cet écart montre que le récipient lui-même (vase intérieur, couvercle, agitateur) absorbe une partie de l'énergie thermique cédée par l'eau chaude, ce qui abaisse la température finale par rapport à la prévision qui ne considérait que les deux échantillons d'eau.</p>
 
               <p style="margin-top:10px;"><strong>d.</strong> En modélisant le calorimètre par sa valeur en eau μ (capacité thermique C<sub>calo</sub> = μ×c<sub>eau</sub>), initialement à θ₁, le système {eau froide ; eau chaude ; calorimètre} étant isolé :</p>
               <div class="calc-step">m₁×c<sub>eau</sub>×(θ<sub>f</sub>−θ₁) + m₂×c<sub>eau</sub>×(θ<sub>f</sub>−θ₂) + μ×c<sub>eau</sub>×(θ<sub>f</sub>−θ₁) = 0</div>
@@ -5902,7 +5902,7 @@ function resetRth() {
   var t = 0;
   window.setTransfMode = function(m, btn) {
     mode = m;
-    document.querySelectorAll('#tab-3 .anim-controls .anim-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.anim-btn[onclick^="setTransfMode"]').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     var msg = document.getElementById('transfMsg');
     if (m === 'conduction') msg.innerHTML = '<strong>Conduction :</strong> l\'agitation se transmet de proche en proche dans le solide, sans déplacement de matière. La chaleur se propage du côté chaud (rouge) vers le côté froid (bleu).';
@@ -5934,7 +5934,7 @@ function resetRth() {
       var cx1 = 250, cy1 = 110, rx = 100, ry = 80;
       var x = cx1 + rx*Math.cos(ang);
       var y = cy1 + ry*Math.sin(ang*1.0);
-      var hot = Math.sin(ang) < -0.3;
+      var hot = Math.cos(ang) < 0; // fluide chaud qui monte, fluide froid qui redescend
       ctx.fillStyle = hot ? '#E8783A' : '#5B8FB9';
       ctx.beginPath(); ctx.arc(x,y,6,0,2*Math.PI); ctx.fill();
     }
@@ -5962,7 +5962,7 @@ function resetRth() {
     else drawRayonnement();
   }
   function loop() { t++; draw(); requestAnimationFrame(loop); }
-  window.setTransfMode('conduction', document.querySelector('#tab-3 .anim-controls .anim-btn'));
+  window.setTransfMode('conduction', document.querySelector('.anim-btn[onclick^="setTransfMode"]'));
   requestAnimationFrame(loop);
 })();
 
