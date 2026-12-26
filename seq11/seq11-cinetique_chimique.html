@@ -1039,7 +1039,7 @@ mark.py-blank {
     <span class="r">2 I⁻</span><sub>(aq)</sub> + <span style="color:var(--orange)">S₂O₈²⁻</span><sub>(aq)</sub>
     → <span class="b">I₂</span><sub>(aq)</sub> + <span style="color:var(--texte-leger2)">2 SO₄²⁻</span><sub>(aq)</sub><br>
     <span style="font-size:.68rem;color:var(--texte-leger2)">
-      Conditions : [I⁻]₀ = 0,100 mol/L · [S₂O₈²⁻]₀ = 0,050 mol/L · T = 20°C · suivi par dosage de I₂
+      Conditions : [I⁻]₀ = 0,500 mol/L · [S₂O₈²⁻]₀ = 0,050 mol/L · T = 20°C · suivi par dosage de I₂
     </span>
   </div>
 
@@ -1238,7 +1238,7 @@ mark.py-blank {
           v = <span class="r">−½ · d[I⁻]/dt</span><br>
           v = <span style="color:var(--orange)">−d[S₂O₈²⁻]/dt</span><br>
           v = <span class="b">+d[I₂]/dt</span><br><br>
-          <span class="g">v_réactif = v_produit = v</span> &nbsp;·&nbsp; Unité : <span class="o">mol · L⁻¹ · min⁻¹</span>
+          <span class="g">Vitesse volumique de disparition d'un réactif = −d[réactif]/dt ; vitesse volumique d'apparition d'un produit = +d[produit]/dt. Ici, celles de S₂O₈²⁻ et de I₂ sont égales ; celle de I⁻ est deux fois plus grande (coefficient 2).</span> &nbsp;·&nbsp; Unité : <span class="o">mol · L⁻¹ · min⁻¹</span>
         </div>
         <div class="lrow" style="align-content:center">
           <div class="lbox"><div class="n" id="lv-A" style="color:var(--rouge)">—</div><div class="l">[I⁻] mol/L</div></div>
@@ -1818,7 +1818,7 @@ for i in range(len(listet)):
           t₁/₂ est la durée au bout de laquelle<br>
           l'avancement atteint <b>la moitié</b> de sa valeur finale<br>
           ξ(t₁/₂) = ξ_max / 2<br><br>
-          <span class="r">Ce qui équivaut à :</span><br>
+          <span class="r">Ce qui équivaut, si A est le réactif limitant et la transformation totale, à :</span><br>
           <span class="r">[A](t₁/₂) = [A]₀ / 2</span><br>
           <span class="b">[P](t₁/₂) = [P]_final / 2</span><br><br>
           <span class="g">Méthode graphique en 3 étapes :</span><br>
@@ -2859,7 +2859,7 @@ plt.show()</textarea>
         <p class="q-text"><strong>6.3.</strong> Retrouver la valeur de t₁/₂ grâce à l'équation de ln[PP] = f(t).
           <button class="btn-indice" onclick="toggleIndice('ind-tp15-6c')">💡 Indice</button>
         </p>
-        <div class="indice-box" id="ind-tp15-6c">Partez de ln[PP](t₁/₂) = ln([PP]₀/2), remplacez ln[PP](t) par l'expression affine trouvée en 6.1, puis isolez t₁/₂. Vous devez retomber sur une relation du type t₁/₂ = −ln 2 / k. Comparez la valeur obtenue à celle trouvée graphiquement en 4.</div>
+        <div class="indice-box" id="ind-tp15-6c">Partez de ln[PP](t₁/₂) = ln([PP]₀/2), remplacez ln[PP](t) par l'expression affine trouvée en 6.1, puis isolez t₁/₂. Vous devez retomber sur une relation du type t₁/₂ = ln 2 / k. Comparez la valeur obtenue à celle trouvée graphiquement en 4.</div>
 
       </div>
     </div><!-- /sub-EntA-2 (Activité 3) -->
@@ -3271,7 +3271,7 @@ print("Modele vB = f([B]^2):  a2 =", a_2, " b2 =", b_2)
           <p><strong>a.</strong> Le diiode I₂ est, d'après la donnée, la seule espèce colorée de cette réaction : c'est un produit. Sa formation peut donc être suivie par <strong>spectrophotométrie</strong> (l'absorbance de la solution augmente au fur et à mesure que I₂ se forme).</p>
           <p style="margin-top:8px;"><strong>b.</strong> Le dioxygène O₂(g) est le seul produit gazeux, formé à partir de réactifs en solution aqueuse : dans un récipient fermé à volume constant, sa formation entraîne une augmentation de la pression. Un <strong>manomètre</strong> est donc adapté à ce suivi.</p>
           <p style="margin-top:8px;"><strong>c.</strong> Toutes les espèces sont gazeuses et incolores : le spectrophotomètre, le conductimètre et le pH-mètre ne conviennent pas. Le nombre total de moles de gaz passe de 4 (réactifs) à 1 + 6 = 7 (produits) : à volume constant, la pression totale augmente. Un <strong>manomètre</strong> est donc adapté.</p>
-          <p style="margin-top:8px;"><strong>d.</strong> Deux capteurs conviennent ici : un <strong>manomètre</strong>, car du CO₂(g) se forme (augmentation de pression en récipient fermé) ; et un <strong>conductimètre</strong>, car la composition ionique de la solution évolue (l'ion H⁺(aq), très mobile, est consommé, tandis que l'ion Ca²⁺(aq), moins mobile, apparaît — la conductivité de la solution diminue au cours du temps).</p>
+          <p style="margin-top:8px;"><strong>d.</strong> Trois capteurs conviennent ici : un <strong>manomètre</strong>, car du CO₂(g) se forme (augmentation de pression en récipient fermé) ; et un <strong>conductimètre</strong>, car la composition ionique de la solution évolue (l'ion H⁺(aq), très mobile, est consommé, tandis que l'ion Ca²⁺(aq), moins mobile, apparaît — la conductivité de la solution diminue au cours du temps) ; et un pH-mètre, car la consommation des ions H⁺ fait augmenter le pH.</p>
         </div>
       </div>
 
@@ -3445,7 +3445,7 @@ print("Modele vB = f([B]^2):  a2 =", a_2, " b2 =", b_2)
         <button class="btn-correction2" onclick="toggleCorrection('corr-ex26')">▶ Voir la correction</button>
         <div class="correction-box" id="corr-ex26">
           <p><strong>a.</strong> Par la méthode de la sécante entre t = 0 et t = 50,0 min :</p>
-          <p style="margin-top:6px;">v<sub>c,0</sub> ≈ |Δ[C₂H₄O]/Δt| = |(48,5 − 86,0)/(50,0 − 0)| = 37,5/50,0 = <strong>0,750 mmol·L⁻¹·min⁻¹</strong> (soit environ 1,25×10⁻⁵ mol·L⁻¹·s⁻¹).</p>
+          <p style="margin-top:6px;">v<sub>c,0</sub> ≈ |Δ[C₂H₄O]/Δt| = |(48,5 − 86,0)/(50,0 − 0)| = 37,5/50,0 = <strong>0,750 mmol·L⁻¹·min⁻¹</strong> (soit environ 1,25×10⁻⁵ mol·L⁻¹·s⁻¹). Remarque : la vitesse diminuant au cours du temps, cette sécante prise sur 50 min sous-estime nettement la vitesse initiale. En traçant la courbe à l'aide d'un tableur et la tangente à l'origine, on obtient plutôt v<sub>c,0</sub> ≈ 1,3 mmol·L⁻¹·min⁻¹.</p>
           <p style="margin-top:10px;"><strong>b.</strong> En calculant ln([C₂H₄O]/[C₂H₄O]₀)/t pour chaque date (avec [C₂H₄O]₀ = 86,0 mmol·L⁻¹) :</p>
           <p style="margin-top:6px;">• à t = 50,0 min : ln(48,5/86,0)/50,0 ≈ −0,0115 min⁻¹<br>
           • à t = 72,0 min : ln(40,7/86,0)/72,0 ≈ −0,0104 min⁻¹<br>
@@ -3894,7 +3894,7 @@ plt.show()</textarea>
               <li>ion tétrathionate / ion thiosulfate : S₄O₆²⁻(aq) / S₂O₃²⁻(aq)</li>
             </ul>
             <p style="margin:0 0 8px;">En présence d'empois d'amidon, les solutions de diiode se colorent en bleu.</p>
-            <p style="margin:0;">Dans chaque mélange réalisé, l'oxydation de l'ion iodure par l'ion peroxodisulfate produit facilement du diiode, tandis que la réduction du diiode par l'ion thiosulfate est très difficile.</p>
+            <p style="margin:0;">Dans chaque mélange réalisé, l'oxydation de l'ion iodure par l'ion peroxodisulfate produit facilement du diiode, tandis que l'oxydation de l'ion thiosulfate par l'ion peroxodisulfate est très lente.</p>
           </div>
         </div>
 
@@ -4146,7 +4146,7 @@ m,p=polyfit_maison(c_I,v_I)</textarea>
             <div class="canvas-wrap"><canvas id="ex38CorrChart2" height="220"></canvas></div>
           </div>
           <div class="py-output" id="py-ex38-corr-output">// Les résultats et les 2 graphiques s'afficheront ici.</div>
-          <p style="margin-top:10px;">Les points s'alignent bien selon une droite pour la méthode 1 (ln([I⁻]/[I⁻]₀) = f(t)) comme pour la méthode 2 (v = f([I⁻]), droite passant approximativement par l'origine) : les deux méthodes confirment que l'évolution de la concentration en ion iodure <strong>suit une loi de vitesse d'ordre un</strong>.</p>
+          <p style="margin-top:10px;">Méthode 1 : les points ln([I⁻]/[I⁻]₀) = f(t) ne sont pas alignés avec l'origine. Le quotient ln([I⁻]/[I⁻]₀)/t passe d'environ −0,092 min⁻¹ (t = 1,0 min) à −0,033 min⁻¹ (t = 24,0 min), alors qu'il devrait rester constant (égal à −k). La méthode 2 conduit à la même conclusion : v n'est pas proportionnelle à [I⁻]. Avec ces mesures, <strong>une loi de vitesse d'ordre un par rapport à l'ion iodure n'est donc pas validée</strong> sur l'ensemble de la durée. Un coefficient de corrélation proche de 1 en valeur absolue ne suffit pas : il faut aussi observer la répartition des points autour de la droite.</p>
         </div>
 
         <div style="margin-top:18px;padding-top:14px;border-top:1.5px solid var(--gris-bord);">
@@ -5402,7 +5402,7 @@ function validerExerciceChimie() {
 >>> Instruction 'break' détectée : Arrêt immédiat du balayage informatique.
 
 <span style="color: #2E7D32; font-weight: bold;">Sortie du Terminal :</span>
-Le temps de demi-réaction déterminé numériquement est de 30 min.
+t = 30 min est la première date du tableau pour laquelle C ≤ C₀/2. Le temps de demi-réaction est donc compris entre 20 et 30 min : par interpolation, t₁/₂ ≈ 23 min.
 
 ✨ <b>Excellent travail !</b> Vos conclusions chimiques sont parfaitement cohérentes avec le comportement attendu de l'algorithme.`;
     document.getElementById("pyGraphWrap").style.display = "block";
