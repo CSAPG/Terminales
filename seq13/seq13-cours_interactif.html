@@ -1426,7 +1426,7 @@
       <div class="legend">F : valeur de la force pressante (N) &nbsp;•&nbsp; P : pression du fluide (Pa) &nbsp;•&nbsp; S : aire de la surface en contact (m²)</div>
     </div>
 
-    <div class="exemple-box"><strong>Exemple :</strong> un plongeur subit, à une profondeur donnée, une pression P = 2,0.10⁵ Pa sur une surface de peau de S = 1,8 m². La force pressante résultante vaut F = P×S = 2,0.10⁵ × 1,8 ≈ 3,6.10⁵ N — d'où l'importance de la combinaison de plongée pour répartir cette pression !</div>
+    <div class="exemple-box"><strong>Exemple :</strong> un plongeur subit, à une profondeur donnée, une pression P = 2,0.10⁵ Pa sur une surface de peau de S = 1,8 m². La somme des valeurs des forces pressantes exercées sur toute la peau vaut P×S = 2,0.10⁵ × 1,8 ≈ 3,6.10⁵ N. Ce n'est pas une résultante : ces forces, perpendiculaires à la peau, s'exercent dans toutes les directions et se compensent en grande partie. Le plongeur n'est pas écrasé, car ses tissus, surtout constitués d'eau, sont à la même pression que l'eau qui l'entoure.</div>
 
     <div class="section-title"><span class="icon">🧮</span> Simulateur — Paroi amovible : F = P × S</div>
     <div class="anim-canvas-wrap">
@@ -1508,7 +1508,7 @@
 
     <div class="activite-card">
       <h3>Activité 1 — Le nautile</h3>
-      <p>Le nautile, mollusque marin, régule sa profondeur en modifiant la quantité de gaz contenue dans les loges de sa coquille, ce qui fait varier son volume immergé effectif et donc la poussée qu'il subit. <em>Document p326</em>.</p>
+      <p>Le nautile, mollusque marin, régule sa profondeur en modifiant la quantité de gaz contenue dans les loges de sa coquille, ce qui fait varier son poids. Son volume, donc la poussée d'Archimède, reste constant : il monte ou descend selon que son poids est inférieur ou supérieur à la poussée. <em>Document p326</em>.</p>
     </div>
 
     <div class="def-card">
@@ -1733,7 +1733,7 @@
   <div class="sub-tab-content" id="sub-B-1">
     <div class="activite-card">
       <h3>Activité 3 — Athérosclérose</h3>
-      <p>Le rétrécissement d'une artère par une plaque d'athérome modifie localement la vitesse du sang, avec des conséquences sur la pression artérielle (voir l'effet Venturi, onglet C).</p>
+      <p>Le rétrécissement d'une artère par une plaque d'athérome modifie localement la vitesse du sang, avec des conséquences sur la pression artérielle (voir l'effet Venturi, partie « Bernoulli &amp; Venturi »).</p>
     </div>
 
     <div class="def-card">
@@ -2331,7 +2331,7 @@
           découlant de la relation de Bernoulli et de la conservation du débit volumique, évaluer la vitesse d'écoulement de l'air au niveau de la sortie du tube de Venturi et la comparer à la valeur mesurée avec un anémomètre.
           <button class="btn-indice2" onclick="toggleIndice2(this,'ind-kite-3')">💡 Indice</button>
         </p>
-        <div class="indice-box" id="ind-kite-3">Repère dans tes mesures les valeurs de P₁ et P₂ aux points de sections S₁ et S₂ correspondant à l'entrée et à la sortie du tube, convertis toutes les grandeurs en unités SI, puis calcule v₁ avec ρ = 1,20 kg·m⁻³ avant de comparer au résultat de l'anémomètre.</div>
+        <div class="indice-box" id="ind-kite-3">Repère dans tes mesures les valeurs de P₁ (partie large du tube, de section S₁) et de P₂ (étranglement, de section S₂), convertis toutes les grandeurs en unités SI, puis calcule v₁ avec ρ = 1,20 kg·m⁻³ avant de comparer au résultat de l'anémomètre (la sortie du tube a la même section S₁ que l'entrée).</div>
 
         <span class="comp-badge communiquer">4 COMMUNIQUER</span><span class="grand-oral-tag">★ Grand Oral</span>
         <p class="activite-question" style="margin-top:10px;">Réaliser une synthèse permettant d'expliquer l'effet Venturi (variation de vitesse et de pression) dans la modélisation réalisée en classe, puis dans le détroit des bouches de Bonifacio.
@@ -2344,7 +2344,7 @@
           <p><strong>1.a.</strong> Le débit volumique D<sub>v</sub> = v×S se conserve le long de l'écoulement. Au niveau de l'étranglement, l'aire S de la section diminue ; pour que le produit v×S reste constant, la vitesse v doit augmenter.</p>
           <p><strong>1.b.</strong> L'écoulement étant horizontal (z₁ = z₂), la relation de Bernoulli se réduit à P + ½ρv² = constante. Comme la vitesse v augmente au niveau de l'étranglement, le terme ½ρv² augmente : pour que la somme reste constante, la pression P doit diminuer. C'est cette dépression localisée qui caractérise l'effet Venturi.</p>
           <p><strong>2.</strong> Cette question dépend de la manipulation réelle du tube de Venturi et de la soufflerie : elle n'a pas de résultat chiffré unique. Méthode attendue : construire un tableau à deux colonnes (position/section S le long du tube ; pression P mesurée au pressiomètre), et relever au moins trois points (entrée du tube, étranglement, sortie) pour un même débit de soufflerie. On doit observer une pression minimale au niveau de la section la plus étroite.</p>
-          <p><strong>3.</strong> Méthode : repérer dans le tableau de mesures les couples (P₁, S₁) à l'entrée et (P₂, S₂) à la sortie du tube, convertir toutes les grandeurs en unités SI, puis calculer v₁ = √[2(P₁−P₂) / (ρ(S₁²/S₂² − 1))] avec ρ = 1,20 kg·m⁻³. On compare ensuite cette valeur théorique à la vitesse v₂ mesurée directement à l'anémomètre en sortie de tube : un bon accord (aux incertitudes de mesure près) valide le modèle de Bernoulli pour cet écoulement d'air.</p>
+          <p><strong>3.</strong> Méthode : repérer dans le tableau de mesures les couples (P₁, S₁) dans la partie large du tube et (P₂, S₂) à l'étranglement, convertir toutes les grandeurs en unités SI, puis calculer v₁ = √[2(P₁−P₂) / (ρ(S₁²/S₂² − 1))] avec ρ = 1,20 kg·m⁻³. La sortie du tube ayant la même section S₁ que l'entrée, l'air y a la même vitesse v₁. On compare donc cette valeur théorique à la vitesse mesurée directement à l'anémomètre en sortie de tube : un bon accord (aux incertitudes de mesure près) valide le modèle de Bernoulli pour cet écoulement d'air.</p>
           <p><strong>4.</strong> Dans les deux situations (tube de Venturi et détroit de Bonifacio), un rétrécissement de la section d'écoulement impose, par conservation du débit volumique, une augmentation locale de la vitesse du fluide. La relation de Bernoulli impose alors, à altitude constante, une diminution corrélée de la pression au niveau de cet étranglement. Le tube de Venturi modélise en classe, à petite échelle et avec de l'air propulsé par une soufflerie, exactement le phénomène qui accélère le vent entre les reliefs de part et d'autre du détroit des bouches de Bonifacio, expliquant les rafales recherchées par les kitesurfeurs.</p>
         </div>
 
@@ -2850,7 +2850,7 @@ u_Dv=np.std(Dv,ddof=1)
           <div class="correction-box" id="cor-ex27">
             <p><strong>a.</strong> L'écoulement est décrit dans le <strong>référentiel lié au ballon</strong> : sur le schéma, le ballon est représenté immobile et ce sont les lignes de courant de l'air qui défilent autour de lui.</p>
             <p><strong>b.</strong> Les lignes de courant sont plus resserrées au voisinage de B qu'au voisinage de A. Or, pour un fluide incompressible, un resserrement des lignes de courant traduit une vitesse d'écoulement plus grande. On en déduit que la vitesse de l'air en B est <strong>supérieure</strong> à la vitesse de l'air en A.</p>
-            <p><strong>c.</strong> D'après la relation de Bernoulli le long d'une ligne de courant (A et B étant à la même altitude), la pression est la plus faible là où la vitesse est la plus grande : la pression en B est donc <strong>inférieure</strong> à la pression en A. Cette différence de pression entre le dessus (A) et le dessous (B) du ballon crée une force résultante non nulle, dirigée de A vers B, qui dévie la trajectoire du ballon perpendiculairement à son mouvement de translation : c'est l'effet Magnus, responsable de la trajectoire courbe de la « frappe enroulée ».</p>
+            <p><strong>c.</strong> D'après la relation de Bernoulli le long d'une ligne de courant (A et B étant à la même altitude), la pression est la plus faible là où la vitesse est la plus grande : la pression en B est donc <strong>inférieure</strong> à la pression en A. Cette différence de pression entre les deux côtés A et B du ballon (vu du dessus) crée une force résultante non nulle, dirigée de A vers B, qui dévie la trajectoire du ballon perpendiculairement à son mouvement de translation : c'est l'effet Magnus, responsable de la trajectoire courbe de la « frappe enroulée ».</p>
           </div>
         </div>
       </div>
