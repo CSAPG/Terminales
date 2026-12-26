@@ -1742,7 +1742,7 @@
         </div>
         <div class="etape-msg-box" id="areaMsgBox" style="justify-content:center;"></div>
         <div class="etape-msg-box" id="areaDataBox" style="justify-content:center;text-align:center;flex-direction:column;gap:4px;"></div>
-        <div class="remarque-box" style="margin-top:10px;font-size:0.80rem;"><strong>Remarque :</strong> le calcul de la vitesse instantanée v en un point quelconque d'une ellipse (équation dite « vis-viva ») n'est pas une capacité exigible en Terminale — seul le cas circulaire uniforme (v = √(GM/r), vu en A1) est au programme. La valeur affichée ici est donnée à titre de <strong>culture scientifique</strong>, pour illustrer concrètement la loi des aires.</div>
+        <div class="remarque-box" style="margin-top:10px;font-size:0.80rem;"><strong>Remarque :</strong> le calcul de la vitesse instantanée v en un point quelconque d'une ellipse (équation dite « vis-viva ») n'est pas une capacité exigible en Terminale — seul le cas circulaire uniforme (v = √(GM/r), vu précédemment dans le cours) est au programme. La valeur affichée ici est donnée à titre de <strong>culture scientifique</strong>, pour illustrer concrètement la loi des aires.</div>
         <p style="margin-top:12px;font-size:0.85rem;text-align:center;">👉 Pour manipuler toi-même une autre simulation de la loi des aires : <a href="https://physique.ostralo.net/kepler/" target="_blank" rel="noopener noreferrer" style="color:var(--bleu);font-weight:700;">physique.ostralo.net/kepler</a></p>
       </div>
     </div>
@@ -1759,7 +1759,7 @@
     <div class="exo-card">
       <h3>✏️ Exercice — Satellite sur une orbite très excentrique</h3>
       <div class="exo-enonce">
-        Un satellite artificiel est placé sur une orbite elliptique très excentrique autour de la Terre. Il passe successivement au <strong>périgée</strong> (point le plus proche, altitude h₁ = 250 km) puis à l'<strong>apogée</strong> (point le plus éloigné, altitude h₂ = 36 000 km). Au périgée et à l'apogée, le vecteur vitesse est perpendiculaire au rayon vecteur Terre-satellite. Donnée : R<sub>T</sub> = 6 371 km. Au périgée, la vitesse mesurée est v₁ = 9,5 km/s.
+        Un satellite artificiel est placé sur une orbite elliptique très excentrique autour de la Terre. Il passe successivement au <strong>périgée</strong> (point le plus proche, altitude h₁ = 250 km) puis à l'<strong>apogée</strong> (point le plus éloigné, altitude h₂ = 36 000 km). Au périgée et à l'apogée, le vecteur vitesse est perpendiculaire au rayon vecteur Terre-satellite. Donnée : R<sub>T</sub> = 6 371 km. Au périgée, la vitesse mesurée est v₁ = 10,2 km/s.
       </div>
       <div class="question-block">
         <div class="question-label">1) D'après la loi des aires, comparer qualitativement la vitesse du satellite au périgée et à l'apogée.</div>
@@ -1770,7 +1770,7 @@
           <label>v₂ ≈</label>
           <input type="text" class="num-input" id="excentr-v2" placeholder="valeur">
           <span class="num-unit">km/s</span>
-          <button class="check-btn" onclick="checkNum('excentr-v2', 1.5, 0.15)">✓ Vérifier</button>
+          <button class="check-btn" onclick="checkNum('excentr-v2', 1.6, 0.1)">✓ Vérifier</button>
           <span class="num-feedback" id="excentr-v2-fb"></span>
         </div>
       </div>
@@ -1783,7 +1783,7 @@
           <div class="calc-step">1) Le périgée est plus proche de la Terre que l'apogée : d'après la loi des aires, pour balayer la même aire en la même durée, le satellite doit se déplacer <strong>plus vite au périgée qu'à l'apogée</strong>.</div>
           <div class="calc-step">2) Au périgée et à l'apogée, <span class="vecsym">v<svg viewBox="0 0 14 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="10" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="10,5 5,1.5 5,8.5" fill="currentColor"/></svg></span> ⊥ rayon vecteur, donc dA/dt = ½·r·v. Comme dA/dt est constante (loi des aires), on a : r₁·v₁ = r₂·v₂</div>
           <div class="calc-step">r₁ = R<sub>T</sub> + h₁ = 6 371 + 250 = 6 621 km &nbsp;&nbsp; r₂ = R<sub>T</sub> + h₂ = 6 371 + 36 000 = 42 371 km</div>
-          <div class="calc-step">v₂ = v₁ × r₁/r₂ = 9,5 × 6 621/42 371 ≈ <strong>1,5 km/s</strong></div>
+          <div class="calc-step">v₂ = v₁ × r₁/r₂ = 10,2 × 6 621/42 371 ≈ <strong>1,6 km/s</strong></div>
           <div class="calc-step">Le satellite est donc environ 6 fois plus lent à l'apogée qu'au périgée, en cohérence avec la réponse qualitative de la question 1.</div>
         </div>
       </div>
@@ -2072,7 +2072,7 @@
           <img src="Entrainements/act1-systeme-ptolemee.png" alt="Schéma du système géocentrique de Ptolémée : sphères concentriques autour de la Terre immobile" style="max-width:200px;display:block;margin:6px 0;border-radius:6px;border:1px solid var(--gris-bord);">
           <strong>c.</strong> Erreurs du doc. 2 : planètes manquantes (inconnues à l'époque), orbites toutes circulaires et non à l'échelle.</p>
           <p><strong>3.</strong> Copernic (1543), Kepler (1609), Galilée (1632) : ouvrages scientifiques non fictifs. Jules Verne (1865) : roman, fictif. Hergé (1953-1954) : bande dessinée, fictive.</p>
-          <p><strong>4.</strong> Distance Terre-Lune : Aristarque de Samos, III<sup>e</sup> s. av. notre ère. Satellites de Jupiter : Galilée, 1609. Anneaux de Saturne : Huygens, 1659. Satellite artificiel : URSS, 1957. Pied sur la Lune : Armstrong, 1969. Sonde hors système solaire : Nasa, 1977. Robot sur une planète : Nasa, 1996. Arrimage sur une comète : ESA, 2014.</p>
+          <p><strong>4.</strong> Distance Terre-Lune : Aristarque de Samos, III<sup>e</sup> s. av. notre ère. Satellites de Jupiter : Galilée, 1610. Anneaux de Saturne : Huygens, 1659. Satellite artificiel : URSS, 1957. Pied sur la Lune : Armstrong, 1969. Sonde hors système solaire : Nasa, Voyager 1, lancée en 1977 (sortie de l'héliosphère en 2012). Robot mobile sur une planète : Nasa, Sojourner sur Mars, 1997 (lancement en 1996). Arrimage sur une comète : ESA, 2014.</p>
           <p><strong>Bilan :</strong> réponse libre — une découverte s'inscrit toujours dans une évolution globale des sciences et techniques.</p>
         </div>
       </div>
@@ -2155,7 +2155,7 @@
       <div class="indice-box" id="ind-p298-2">Construis d'abord <em>v</em>(t<sub>1</sub>) et <em>v</em>(t<sub>3</sub>) à partir des positions M<sub>0</sub>M<sub>2</sub> et M<sub>2</sub>M<sub>4</sub>, puis calcule Δ<em>v</em>(t<sub>2</sub>) = <em>v</em>(t<sub>3</sub>) − <em>v</em>(t<sub>1</sub>) par construction vectorielle (translate −<em>v</em>(t<sub>1</sub>) à l'extrémité de <em>v</em>(t<sub>3</sub>)). Le vecteur accélération est colinéaire à Δ<em>v</em>(t<sub>2</sub>).</div>
 
       <p style="font-weight:700;color:var(--bleu);margin-top:18px;">3. Communiquer <span style="background:#C0392B;color:#fff;font-size:0.68rem;font-weight:800;padding:2px 8px;border-radius:6px;vertical-align:middle;">GRAND ORAL</span></p>
-      <p class="q-text">Caractériser les vecteurs vitesse et accélération dans le repère de Frenet pour les mouvements circulaires et uniforme.
+      <p class="q-text">Caractériser les vecteurs vitesse et accélération dans le repère de Frenet pour un mouvement circulaire et pour un mouvement circulaire uniforme.
         <button class="btn-indice" onclick="toggleIndice('ind-p298-3')">💡 Indice</button>
       </p>
       <div class="indice-box" id="ind-p298-3">Distingue le cas général (mouvement circulaire quelconque) du cas particulier où la vitesse est constante (mouvement circulaire uniforme) : que devient alors la composante tangentielle de l'accélération ?</div>
@@ -3453,7 +3453,7 @@ print("Coefficient directeur k =", m, "m2/s")
             <div class="py-console" id="py-console-39-1-corr">Cliquez sur « ▶ Exécuter » pour lancer le programme corrigé.</div>
           <div class="py-figures" id="py-figures-39-1-corr"></div>
           </div>
-          <p style="margin:0 0 8px;">Le graphique obtenu est (aux fluctuations de mesure près) une <strong>droite passant par l'origine</strong> : l'aire balayée par le segment [Terre–ISS] croît proportionnellement au temps, quel que soit l'intervalle considéré. La <strong>2<sup>e</sup> loi de Kepler (loi des aires) est donc vérifiée</strong> pour le mouvement de l'ISS.</p>
+          <p style="margin:0 0 8px;">Le graphique obtenu est (aux fluctuations de mesure près) une <strong>droite passant par l'origine</strong> : l'aire balayée par le segment [Terre–ISS] croît proportionnellement au temps, quel que soit l'intervalle considéré. La <strong>2<sup>e</sup> loi de Kepler (loi des aires) est donc vérifiée</strong> pour le mouvement de l'ISS.<br><em>Remarque :</em> la latitude et la longitude repèrent l'ISS dans le référentiel terrestre, alors que la loi des aires s'énonce dans le référentiel géocentrique. La Terre tournant bien plus lentement que l'ISS (24 h contre environ 1 h 30), l'écart reste de quelques pourcents ; il peut expliquer un léger défaut d'alignement.</p>
 
           <p style="margin:0 0 8px;"><strong>c.</strong> Système : {ISS}, de masse m. Référentiel géocentrique supposé galiléen. Dans le repère de Frenet (M ; <span class="vecsym">u<svg viewBox="0 0 14 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="10" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="10,5 5,1.5 5,8.5" fill="currentColor"/></svg></span><sub>t</sub>, <span class="vecsym">u<svg viewBox="0 0 14 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="10" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="10,5 5,1.5 5,8.5" fill="currentColor"/></svg></span><sub>n</sub>), seule force : <span class="vecsym">F<svg viewBox="0 0 20 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="16" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="16,5 11,1.5 11,8.5" fill="currentColor"/></svg></span> = G·M<sub>T</sub>·m/(R<sub>T</sub>+h)² · <span class="vecsym">u<svg viewBox="0 0 14 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="10" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="10,5 5,1.5 5,8.5" fill="currentColor"/></svg></span><sub>n</sub>. D'après la 2<sup>e</sup> loi de Newton, m<span class="vecsym">a<svg viewBox="0 0 13 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="9" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="9,5 4,1.5 4,8.5" fill="currentColor"/></svg></span> = <span class="vecsym">F<svg viewBox="0 0 20 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="16" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="16,5 11,1.5 11,8.5" fill="currentColor"/></svg></span>, soit en projection sur <span class="vecsym">u<svg viewBox="0 0 14 10" xmlns="http://www.w3.org/2000/svg"><line x1="1" y1="5" x2="10" y2="5" stroke="currentColor" stroke-width="1.6"/><polygon points="10,5 5,1.5 5,8.5" fill="currentColor"/></svg></span><sub>n</sub> : m·v²/(R<sub>T</sub>+h) = G·M<sub>T</sub>·m/(R<sub>T</sub>+h)². Après simplification par m puis isolement de M<sub>T</sub> : <strong>M<sub>T</sub> = v²×(R<sub>T</sub>+h)/G</strong>.</p>
 
